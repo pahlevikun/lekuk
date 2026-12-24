@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Y" format="2">
-  <advance width="631"/>
+  <advance width="656"/>
   <unicode hex="0059"/>
-  <anchor x="315" y="720" name="top"/>
-  <anchor x="315" y="0" name="bottom"/>
-  <anchor x="315" y="0" name="ogonek"/>
+  <anchor x="328" y="720" name="top"/>
+  <anchor x="328" y="0" name="bottom"/>
+  <anchor x="328" y="0" name="ogonek"/>
   <outline>
     <contour>
-      <point x="21.9336" y="720.0" type="line"/>
-      <point x="259.6576753173828" y="302.3999938964844" type="line"/>
-      <point x="262.30768447265626" y="302.3999938964844" type="line"/>
-      <point x="262.30768447265626" y="0.0" type="line"/>
-      <point x="368.30768447265626" y="0.0" type="line"/>
-      <point x="368.30768447265626" y="302.3999938964844" type="line"/>
-      <point x="370.95767836914064" y="302.3999938964844" type="line"/>
-      <point x="608.6817689453125" y="720.0" type="line"/>
-      <point x="497.38175063476564" y="720.0" type="line"/>
-      <point x="315.30768447265626" y="400.1580505371094" type="line"/>
-      <point x="133.23360305175783" y="720.0" type="line"/>
+      <point x="34.632" y="720.0" type="line"/>
+      <point x="272.3560753173828" y="302.3999938964844" type="line"/>
+      <point x="275.00608447265626" y="302.3999938964844" type="line"/>
+      <point x="275.00608447265626" y="0.0" type="line"/>
+      <point x="381.00608447265626" y="0.0" type="line"/>
+      <point x="381.00608447265626" y="302.3999938964844" type="line"/>
+      <point x="383.65607836914063" y="302.3999938964844" type="line"/>
+      <point x="621.3801689453124" y="720.0" type="line"/>
+      <point x="510.08015063476563" y="720.0" type="line"/>
+      <point x="328.00608447265626" y="400.1580505371094" type="line"/>
+      <point x="145.93200305175782" y="720.0" type="line"/>
     </contour>
   </outline>
 </glyph>

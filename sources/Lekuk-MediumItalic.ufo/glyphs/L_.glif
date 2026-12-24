@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="L" format="2">
-  <advance width="553"/>
+  <advance width="566"/>
   <unicode hex="004C"/>
   <anchor x="191" y="720" name="top"/>
   <anchor x="248" y="0" name="bottom"/>

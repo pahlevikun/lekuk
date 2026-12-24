@@ -387,6 +387,10 @@ def build_master(weight, stem, weight_class, italic):
     def add_letter(ch, W, els, side=None):
         lsb, rsb = sidebearings(side or ch, stem)
         path = outline(els)
+        if ch == "J" and path.bounds[0] < 0:
+            # J's corner tail grows left of the drawing box in the heavier weights (it touched R, A, K in Bold);
+            # its left sidebearing is counted from the tail's tip instead
+            lsb -= path.bounds[0]
         names[ch] = glyph_name(ch)
         g = add_drawn(names[ch], W, path, lsb, rsb, ord(ch))
         profiles[ch] = kern.profile(path, lsb, g.width)

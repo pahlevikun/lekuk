@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Jcircumflex" format="2">
-  <advance width="354"/>
+  <advance width="400"/>
   <unicode hex="0134"/>
   <outline>
     <component base="J"/>
-    <component base="uni0302.case" xOffset="234"/>
+    <component base="uni0302.case" xOffset="280"/>
   </outline>
 </glyph>

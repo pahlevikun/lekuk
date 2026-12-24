@@ -108,6 +108,10 @@
       <string>k</string>
       <string>uni0137</string>
     </array>
+    <key>public.kern1.q</key>
+    <array>
+      <string>q</string>
+    </array>
     <key>public.kern1.quotedblleft</key>
     <array>
       <string>quotedblleft</string>
@@ -312,6 +316,11 @@
     <key>public.kern2.hyphen</key>
     <array>
       <string>hyphen</string>
+    </array>
+    <key>public.kern2.j</key>
+    <array>
+      <string>j</string>
+      <string>jcircumflex</string>
     </array>
     <key>public.kern2.m</key>
     <array>

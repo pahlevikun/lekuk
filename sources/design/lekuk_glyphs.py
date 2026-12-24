@@ -606,6 +606,8 @@ FINAL = dict(ks.CONCEPTS["4"], sr=1, st=3, se=3, sk=4, sf=1, sd=None, dot="round
                    # 24 Dec 2026 (Farhan: some pairs looked joined at text sizes): the flat-cut tips of diagonals and
                    # the r flag got more room, so tip-to-tip gaps stay near half of the n-n gap instead of a third
                    "v": (.45, .45), "w": (.45, .45), "x": (.45, .45), "y": (.45, .45), "k": (1, .45), "r": (1, .45),
-                   "A": (.38, .38), "V": (.38, .38), "W": (.38, .38), "X": (.38, .38), "Y": (.38, .38),
-                   "K": (1, .38), "T": (.38, .38), "L": (1, .38)},
+                   # capitals (Farhan: "seperti APTV"): the T bar end and the flat tips of A V W X Y K L meet their
+                   # neighbour at the same height, so they get a little more room than the lowercase
+                   "A": (.6, .6), "V": (.6, .6), "W": (.6, .6), "X": (.6, .6), "Y": (.6, .6),
+                   "K": (1, .6), "T": (.6, .6), "L": (1, .6), "J": (.8, 1)},
              xh=530, wf=0.93, archjoin=(0.42, 0.44, 1.0, 1.0), rneck=1.2, rfill=0.25)

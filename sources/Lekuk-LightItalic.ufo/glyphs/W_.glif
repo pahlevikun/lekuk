@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="W" format="2">
-  <advance width="899"/>
+  <advance width="922"/>
   <unicode hex="0057"/>
-  <anchor x="530" y="720" name="top"/>
-  <anchor x="403" y="0" name="bottom"/>
-  <anchor x="611" y="0" name="ogonek"/>
+  <anchor x="541" y="720" name="top"/>
+  <anchor x="414" y="0" name="bottom"/>
+  <anchor x="622" y="0" name="ogonek"/>
   <outline>
     <contour>
-      <point x="100.15597622235155" y="720.0" type="line"/>
-      <point x="174.70035174799898" y="0.0" type="line"/>
-      <point x="235.46034625483492" y="0.0" type="line"/>
-      <point x="510.0370773784771" y="609.2628784179688" type="line"/>
-      <point x="569.754810366163" y="0.0" type="line"/>
-      <point x="630.514820131788" y="0.0" type="line"/>
-      <point x="958.9700631364141" y="720.0" type="line"/>
-      <point x="898.2100533707891" y="720.0" type="line"/>
-      <point x="619.7687995441178" y="109.63469696044922" type="line"/>
-      <point x="559.9430245621953" y="720.0" type="line"/>
-      <point x="499.1830147965703" y="720.0" type="line"/>
-      <point x="224.10944662886573" y="109.6346664428711" type="line"/>
-      <point x="160.91597454388477" y="720.0" type="line"/>
+      <point x="111.69277622235155" y="720.0" type="line"/>
+      <point x="186.23715174799895" y="0.0" type="line"/>
+      <point x="246.9971462548349" y="0.0" type="line"/>
+      <point x="521.573877378477" y="609.2628784179688" type="line"/>
+      <point x="581.291610366163" y="0.0" type="line"/>
+      <point x="642.051620131788" y="0.0" type="line"/>
+      <point x="970.506863136414" y="720.0" type="line"/>
+      <point x="909.746853370789" y="720.0" type="line"/>
+      <point x="631.3055995441177" y="109.63469696044922" type="line"/>
+      <point x="571.4798245621953" y="720.0" type="line"/>
+      <point x="510.7198147965703" y="720.0" type="line"/>
+      <point x="235.6462466288657" y="109.6346664428711" type="line"/>
+      <point x="172.45277454388474" y="720.0" type="line"/>
     </contour>
   </outline>
 </glyph>

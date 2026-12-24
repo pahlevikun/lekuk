@@ -5,7 +5,7 @@
     <key>A</key>
     <dict>
       <key>Oslash</key>
-      <integer>-15</integer>
+      <integer>-25</integer>
     </dict>
     <key>Aacute</key>
     <dict>
@@ -23,7 +23,7 @@
     <key>Abreve</key>
     <dict>
       <key>Oslash</key>
-      <integer>-15</integer>
+      <integer>-25</integer>
     </dict>
     <key>Acircumflex</key>
     <dict>
@@ -67,22 +67,22 @@
     <key>Amacron</key>
     <dict>
       <key>Oslash</key>
-      <integer>-15</integer>
+      <integer>-25</integer>
     </dict>
     <key>Aogonek</key>
     <dict>
       <key>Oslash</key>
-      <integer>-15</integer>
+      <integer>-25</integer>
       <key>y</key>
-      <integer>-10</integer>
+      <integer>-20</integer>
       <key>yacute</key>
-      <integer>0</integer>
+      <integer>-10</integer>
       <key>ycircumflex</key>
-      <integer>-10</integer>
+      <integer>-20</integer>
       <key>ydieresis</key>
-      <integer>0</integer>
-      <key>ygrave</key>
       <integer>-10</integer>
+      <key>ygrave</key>
+      <integer>-20</integer>
     </dict>
     <key>Aring</key>
     <dict>
@@ -151,40 +151,28 @@
     <key>K</key>
     <dict>
       <key>Oslash</key>
-      <integer>-15</integer>
-      <key>oslash</key>
-      <integer>-5</integer>
-      <key>ycircumflex</key>
-      <integer>-5</integer>
-      <key>ydieresis</key>
       <integer>-30</integer>
+      <key>oslash</key>
+      <integer>-15</integer>
+      <key>ycircumflex</key>
+      <integer>-20</integer>
+      <key>ydieresis</key>
+      <integer>-45</integer>
     </dict>
     <key>L</key>
     <dict>
       <key>Oslash</key>
-      <integer>-10</integer>
-      <key>yacute</key>
-      <integer>-100</integer>
-      <key>ydieresis</key>
-      <integer>-100</integer>
+      <integer>-25</integer>
     </dict>
     <key>Lacute</key>
     <dict>
       <key>Oslash</key>
-      <integer>-10</integer>
-      <key>yacute</key>
-      <integer>-100</integer>
-      <key>ydieresis</key>
-      <integer>-100</integer>
+      <integer>-25</integer>
     </dict>
     <key>Lcaron</key>
     <dict>
       <key>Oslash</key>
-      <integer>-10</integer>
-      <key>yacute</key>
-      <integer>-100</integer>
-      <key>ydieresis</key>
-      <integer>-100</integer>
+      <integer>-25</integer>
     </dict>
     <key>Lslash</key>
     <dict>
@@ -252,16 +240,6 @@
       <integer>-50</integer>
       <key>Utilde</key>
       <integer>-50</integer>
-      <key>W</key>
-      <integer>-110</integer>
-      <key>Wacute</key>
-      <integer>-110</integer>
-      <key>Wcircumflex</key>
-      <integer>-110</integer>
-      <key>Wdieresis</key>
-      <integer>-110</integer>
-      <key>Wgrave</key>
-      <integer>-110</integer>
       <key>uni0122</key>
       <integer>-45</integer>
       <key>v</key>
@@ -330,39 +308,39 @@
     <key>Oslash</key>
     <dict>
       <key>T</key>
-      <integer>-10</integer>
+      <integer>-25</integer>
       <key>Tbar</key>
       <integer>-5</integer>
       <key>Tcaron</key>
-      <integer>-10</integer>
+      <integer>-25</integer>
       <key>V</key>
-      <integer>-15</integer>
+      <integer>-25</integer>
       <key>W</key>
-      <integer>-15</integer>
+      <integer>-25</integer>
       <key>Wacute</key>
-      <integer>-15</integer>
+      <integer>-25</integer>
       <key>Wcircumflex</key>
-      <integer>-15</integer>
+      <integer>-25</integer>
       <key>Wdieresis</key>
-      <integer>-15</integer>
+      <integer>-25</integer>
       <key>Wgrave</key>
-      <integer>-15</integer>
+      <integer>-25</integer>
       <key>X</key>
-      <integer>-15</integer>
+      <integer>-30</integer>
       <key>Y</key>
-      <integer>-15</integer>
+      <integer>-30</integer>
       <key>Yacute</key>
       <integer>-5</integer>
       <key>Ycircumflex</key>
-      <integer>-15</integer>
+      <integer>-30</integer>
       <key>Ydieresis</key>
       <integer>-5</integer>
       <key>Ygrave</key>
-      <integer>-15</integer>
+      <integer>-30</integer>
       <key>uni0162</key>
-      <integer>-10</integer>
+      <integer>-25</integer>
       <key>uni021A</key>
-      <integer>-10</integer>
+      <integer>-25</integer>
     </dict>
     <key>Otilde</key>
     <dict>
@@ -372,75 +350,69 @@
     <key>T</key>
     <dict>
       <key>acircumflex</key>
-      <integer>-90</integer>
-      <key>adieresis</key>
-      <integer>-65</integer>
-      <key>amacron</key>
-      <integer>-115</integer>
-      <key>atilde</key>
-      <integer>-50</integer>
-      <key>cacute</key>
       <integer>-105</integer>
-      <key>ccaron</key>
-      <integer>-30</integer>
-      <key>ccircumflex</key>
-      <integer>35</integer>
-      <key>ecaron</key>
+      <key>adieresis</key>
+      <integer>-75</integer>
+      <key>atilde</key>
       <integer>-65</integer>
+      <key>ccaron</key>
+      <integer>-40</integer>
+      <key>ccircumflex</key>
+      <integer>20</integer>
+      <key>ecaron</key>
+      <integer>-80</integer>
       <key>ecircumflex</key>
-      <integer>-95</integer>
+      <integer>-110</integer>
       <key>edieresis</key>
-      <integer>-70</integer>
+      <integer>-80</integer>
       <key>emacron</key>
-      <integer>-90</integer>
-      <key>gbreve</key>
       <integer>-105</integer>
       <key>gcircumflex</key>
-      <integer>5</integer>
-      <key>ncaron</key>
-      <integer>-55</integer>
-      <key>ntilde</key>
-      <integer>-50</integer>
-      <key>odieresis</key>
-      <integer>-85</integer>
-      <key>ohungarumlaut</key>
-      <integer>-65</integer>
-      <key>otilde</key>
-      <integer>-75</integer>
-      <key>racute</key>
-      <integer>-60</integer>
-      <key>rcaron</key>
-      <integer>15</integer>
-      <key>sacute</key>
-      <integer>-105</integer>
-      <key>scaron</key>
-      <integer>-30</integer>
-      <key>scircumflex</key>
-      <integer>35</integer>
-      <key>ubreve</key>
-      <integer>-100</integer>
-      <key>ucircumflex</key>
-      <integer>-85</integer>
-      <key>udieresis</key>
-      <integer>-60</integer>
-      <key>uhungarumlaut</key>
-      <integer>-35</integer>
-      <key>umacron</key>
-      <integer>-80</integer>
-      <key>utilde</key>
-      <integer>-75</integer>
-      <key>wcircumflex</key>
-      <integer>-95</integer>
-      <key>yacute</key>
-      <integer>-90</integer>
-      <key>ycircumflex</key>
-      <integer>30</integer>
-      <key>ydieresis</key>
-      <integer>-25</integer>
-      <key>zacute</key>
-      <integer>-85</integer>
-      <key>zcaron</key>
       <integer>-10</integer>
+      <key>ncaron</key>
+      <integer>-70</integer>
+      <key>ntilde</key>
+      <integer>-60</integer>
+      <key>odieresis</key>
+      <integer>-100</integer>
+      <key>ohungarumlaut</key>
+      <integer>-80</integer>
+      <key>otilde</key>
+      <integer>-90</integer>
+      <key>racute</key>
+      <integer>-75</integer>
+      <key>rcaron</key>
+      <integer>5</integer>
+      <key>sacute</key>
+      <integer>-115</integer>
+      <key>scaron</key>
+      <integer>-40</integer>
+      <key>scircumflex</key>
+      <integer>20</integer>
+      <key>ubreve</key>
+      <integer>-115</integer>
+      <key>ucircumflex</key>
+      <integer>-100</integer>
+      <key>udieresis</key>
+      <integer>-70</integer>
+      <key>uhungarumlaut</key>
+      <integer>-50</integer>
+      <key>umacron</key>
+      <integer>-95</integer>
+      <key>utilde</key>
+      <integer>-90</integer>
+      <key>wcircumflex</key>
+      <integer>-110</integer>
+      <key>yacute</key>
+      <integer>-105</integer>
+      <key>ycircumflex</key>
+      <integer>20</integer>
+      <key>ydieresis</key>
+      <integer>-40</integer>
+      <key>zacute</key>
+      <integer>-100</integer>
+      <key>zcaron</key>
+      <integer>-25</integer>
     </dict>
     <key>Tbar</key>
     <dict>
@@ -486,6 +458,8 @@
       <integer>-55</integer>
       <key>Q</key>
       <integer>-55</integer>
+      <key>aacute</key>
+      <integer>-120</integer>
       <key>acircumflex</key>
       <integer>-85</integer>
       <key>adieresis</key>
@@ -520,6 +494,8 @@
       <integer>-50</integer>
       <key>ntilde</key>
       <integer>-45</integer>
+      <key>ocircumflex</key>
+      <integer>-110</integer>
       <key>odieresis</key>
       <integer>-80</integer>
       <key>ohungarumlaut</key>
@@ -568,240 +544,232 @@
     <key>Tcaron</key>
     <dict>
       <key>Ccaron</key>
-      <integer>-35</integer>
-      <key>Jcircumflex</key>
-      <integer>-65</integer>
-      <key>acircumflex</key>
-      <integer>-90</integer>
-      <key>adieresis</key>
-      <integer>-65</integer>
-      <key>amacron</key>
-      <integer>-115</integer>
-      <key>atilde</key>
       <integer>-50</integer>
-      <key>cacute</key>
+      <key>acircumflex</key>
       <integer>-105</integer>
-      <key>ccaron</key>
-      <integer>-30</integer>
-      <key>ccircumflex</key>
-      <integer>35</integer>
-      <key>ecaron</key>
+      <key>adieresis</key>
+      <integer>-75</integer>
+      <key>atilde</key>
       <integer>-65</integer>
+      <key>ccaron</key>
+      <integer>-40</integer>
+      <key>ccircumflex</key>
+      <integer>20</integer>
+      <key>ecaron</key>
+      <integer>-80</integer>
       <key>ecircumflex</key>
-      <integer>-95</integer>
+      <integer>-110</integer>
       <key>edieresis</key>
-      <integer>-70</integer>
+      <integer>-80</integer>
       <key>emacron</key>
-      <integer>-90</integer>
-      <key>gbreve</key>
       <integer>-105</integer>
       <key>gcircumflex</key>
-      <integer>5</integer>
-      <key>hcircumflex</key>
-      <integer>110</integer>
-      <key>ncaron</key>
-      <integer>-55</integer>
-      <key>ntilde</key>
-      <integer>-50</integer>
-      <key>odieresis</key>
-      <integer>-85</integer>
-      <key>ohungarumlaut</key>
-      <integer>-65</integer>
-      <key>otilde</key>
-      <integer>-75</integer>
-      <key>racute</key>
-      <integer>-60</integer>
-      <key>rcaron</key>
-      <integer>15</integer>
-      <key>sacute</key>
-      <integer>-105</integer>
-      <key>scaron</key>
-      <integer>-30</integer>
-      <key>scircumflex</key>
-      <integer>35</integer>
-      <key>ubreve</key>
-      <integer>-100</integer>
-      <key>ucircumflex</key>
-      <integer>-85</integer>
-      <key>udieresis</key>
-      <integer>-60</integer>
-      <key>uhungarumlaut</key>
-      <integer>-35</integer>
-      <key>umacron</key>
-      <integer>-80</integer>
-      <key>utilde</key>
-      <integer>-75</integer>
-      <key>wcircumflex</key>
-      <integer>-95</integer>
-      <key>yacute</key>
-      <integer>-90</integer>
-      <key>ycircumflex</key>
-      <integer>30</integer>
-      <key>ydieresis</key>
-      <integer>-25</integer>
-      <key>zacute</key>
-      <integer>-85</integer>
-      <key>zcaron</key>
       <integer>-10</integer>
+      <key>hcircumflex</key>
+      <integer>100</integer>
+      <key>ncaron</key>
+      <integer>-70</integer>
+      <key>ntilde</key>
+      <integer>-60</integer>
+      <key>odieresis</key>
+      <integer>-100</integer>
+      <key>ohungarumlaut</key>
+      <integer>-80</integer>
+      <key>otilde</key>
+      <integer>-90</integer>
+      <key>racute</key>
+      <integer>-75</integer>
+      <key>rcaron</key>
+      <integer>5</integer>
+      <key>sacute</key>
+      <integer>-115</integer>
+      <key>scaron</key>
+      <integer>-40</integer>
+      <key>scircumflex</key>
+      <integer>20</integer>
+      <key>ubreve</key>
+      <integer>-115</integer>
+      <key>ucircumflex</key>
+      <integer>-100</integer>
+      <key>udieresis</key>
+      <integer>-70</integer>
+      <key>uhungarumlaut</key>
+      <integer>-50</integer>
+      <key>umacron</key>
+      <integer>-95</integer>
+      <key>utilde</key>
+      <integer>-90</integer>
+      <key>wcircumflex</key>
+      <integer>-110</integer>
+      <key>yacute</key>
+      <integer>-105</integer>
+      <key>ycircumflex</key>
+      <integer>20</integer>
+      <key>ydieresis</key>
+      <integer>-40</integer>
+      <key>zacute</key>
+      <integer>-100</integer>
+      <key>zcaron</key>
+      <integer>-25</integer>
     </dict>
     <key>V</key>
     <dict>
       <key>adieresis</key>
-      <integer>-65</integer>
+      <integer>-80</integer>
       <key>atilde</key>
-      <integer>-55</integer>
+      <integer>-65</integer>
       <key>ccaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>ccircumflex</key>
-      <integer>20</integer>
+      <integer>5</integer>
       <key>rcaron</key>
-      <integer>15</integer>
+      <integer>0</integer>
       <key>scaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>scircumflex</key>
-      <integer>20</integer>
+      <integer>5</integer>
       <key>uhungarumlaut</key>
-      <integer>-50</integer>
+      <integer>-65</integer>
     </dict>
     <key>W</key>
     <dict>
       <key>adieresis</key>
-      <integer>-65</integer>
+      <integer>-75</integer>
       <key>atilde</key>
-      <integer>-55</integer>
+      <integer>-65</integer>
       <key>ccaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>ccircumflex</key>
-      <integer>25</integer>
+      <integer>10</integer>
       <key>rcaron</key>
-      <integer>15</integer>
+      <integer>0</integer>
       <key>scaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>scircumflex</key>
-      <integer>25</integer>
+      <integer>10</integer>
     </dict>
     <key>Wacute</key>
     <dict>
       <key>adieresis</key>
-      <integer>-65</integer>
+      <integer>-75</integer>
       <key>atilde</key>
-      <integer>-55</integer>
+      <integer>-65</integer>
       <key>ccaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>ccircumflex</key>
-      <integer>25</integer>
+      <integer>10</integer>
       <key>rcaron</key>
-      <integer>15</integer>
+      <integer>0</integer>
       <key>scaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>scircumflex</key>
-      <integer>25</integer>
+      <integer>10</integer>
     </dict>
     <key>Wcircumflex</key>
     <dict>
       <key>adieresis</key>
-      <integer>-65</integer>
+      <integer>-75</integer>
       <key>atilde</key>
-      <integer>-55</integer>
+      <integer>-65</integer>
       <key>ccaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>ccircumflex</key>
-      <integer>25</integer>
+      <integer>10</integer>
       <key>rcaron</key>
-      <integer>15</integer>
+      <integer>0</integer>
       <key>scaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>scircumflex</key>
-      <integer>25</integer>
+      <integer>10</integer>
     </dict>
     <key>Wdieresis</key>
     <dict>
       <key>adieresis</key>
-      <integer>-65</integer>
+      <integer>-75</integer>
       <key>atilde</key>
-      <integer>-55</integer>
+      <integer>-65</integer>
       <key>ccaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>ccircumflex</key>
-      <integer>25</integer>
+      <integer>10</integer>
       <key>rcaron</key>
-      <integer>15</integer>
+      <integer>0</integer>
       <key>scaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>scircumflex</key>
-      <integer>25</integer>
+      <integer>10</integer>
     </dict>
     <key>Wgrave</key>
     <dict>
       <key>adieresis</key>
-      <integer>-65</integer>
+      <integer>-75</integer>
       <key>atilde</key>
-      <integer>-55</integer>
+      <integer>-65</integer>
       <key>ccaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>ccircumflex</key>
-      <integer>25</integer>
+      <integer>10</integer>
       <key>rcaron</key>
-      <integer>15</integer>
+      <integer>0</integer>
       <key>scaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>scircumflex</key>
-      <integer>25</integer>
+      <integer>10</integer>
     </dict>
     <key>X</key>
     <dict>
       <key>Oslash</key>
-      <integer>-15</integer>
+      <integer>-30</integer>
       <key>oslash</key>
-      <integer>-5</integer>
+      <integer>-20</integer>
     </dict>
     <key>Y</key>
     <dict>
       <key>adieresis</key>
-      <integer>-65</integer>
-      <key>atilde</key>
-      <integer>-55</integer>
-      <key>ccaron</key>
-      <integer>-30</integer>
-      <key>ccircumflex</key>
-      <integer>10</integer>
-      <key>ecaron</key>
-      <integer>-70</integer>
-      <key>edieresis</key>
-      <integer>-70</integer>
-      <key>emacron</key>
-      <integer>-95</integer>
-      <key>gcircumflex</key>
-      <integer>-20</integer>
-      <key>ncaron</key>
-      <integer>-60</integer>
-      <key>ntilde</key>
-      <integer>-50</integer>
-      <key>odieresis</key>
-      <integer>-90</integer>
-      <key>ohungarumlaut</key>
-      <integer>-90</integer>
-      <key>otilde</key>
       <integer>-80</integer>
+      <key>atilde</key>
+      <integer>-70</integer>
+      <key>ccaron</key>
+      <integer>-45</integer>
+      <key>ccircumflex</key>
+      <integer>-5</integer>
+      <key>ecaron</key>
+      <integer>-80</integer>
+      <key>edieresis</key>
+      <integer>-85</integer>
+      <key>gcircumflex</key>
+      <integer>-35</integer>
+      <key>ncaron</key>
+      <integer>-70</integer>
+      <key>ntilde</key>
+      <integer>-65</integer>
+      <key>odieresis</key>
+      <integer>-105</integer>
+      <key>ohungarumlaut</key>
+      <integer>-105</integer>
+      <key>otilde</key>
+      <integer>-90</integer>
       <key>racute</key>
-      <integer>-85</integer>
+      <integer>-95</integer>
       <key>rcaron</key>
-      <integer>15</integer>
+      <integer>0</integer>
       <key>scaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>scircumflex</key>
-      <integer>10</integer>
+      <integer>-5</integer>
       <key>udieresis</key>
-      <integer>-60</integer>
-      <key>uhungarumlaut</key>
-      <integer>-60</integer>
-      <key>umacron</key>
-      <integer>-85</integer>
-      <key>utilde</key>
       <integer>-75</integer>
+      <key>uhungarumlaut</key>
+      <integer>-75</integer>
+      <key>umacron</key>
+      <integer>-100</integer>
+      <key>utilde</key>
+      <integer>-90</integer>
     </dict>
     <key>Yacute</key>
     <dict>
+      <key>acircumflex</key>
+      <integer>-115</integer>
       <key>adieresis</key>
       <integer>-55</integer>
       <key>amacron</key>
@@ -812,14 +780,24 @@
       <integer>-25</integer>
       <key>ccircumflex</key>
       <integer>20</integer>
+      <key>ebreve</key>
+      <integer>-105</integer>
       <key>ecaron</key>
       <integer>-60</integer>
       <key>edieresis</key>
       <integer>-65</integer>
       <key>emacron</key>
       <integer>-85</integer>
+      <key>gbreve</key>
+      <integer>-100</integer>
       <key>gcircumflex</key>
       <integer>-15</integer>
+      <key>m</key>
+      <integer>-95</integer>
+      <key>n</key>
+      <integer>-95</integer>
+      <key>nacute</key>
+      <integer>-95</integer>
       <key>ncaron</key>
       <integer>-50</integer>
       <key>ntilde</key>
@@ -828,8 +806,14 @@
       <integer>-80</integer>
       <key>ohungarumlaut</key>
       <integer>-80</integer>
+      <key>omacron</key>
+      <integer>-105</integer>
       <key>otilde</key>
       <integer>-70</integer>
+      <key>p</key>
+      <integer>-95</integer>
+      <key>r</key>
+      <integer>-95</integer>
       <key>racute</key>
       <integer>-75</integer>
       <key>rcaron</key>
@@ -838,12 +822,30 @@
       <integer>-20</integer>
       <key>scircumflex</key>
       <integer>20</integer>
+      <key>u</key>
+      <integer>-95</integer>
+      <key>uacute</key>
+      <integer>-95</integer>
+      <key>ubreve</key>
+      <integer>-95</integer>
+      <key>ucircumflex</key>
+      <integer>-95</integer>
       <key>udieresis</key>
       <integer>-55</integer>
+      <key>ugrave</key>
+      <integer>-95</integer>
       <key>uhungarumlaut</key>
       <integer>-50</integer>
       <key>umacron</key>
       <integer>-75</integer>
+      <key>uni0146</key>
+      <integer>-95</integer>
+      <key>uni0157</key>
+      <integer>-95</integer>
+      <key>uogonek</key>
+      <integer>-95</integer>
+      <key>uring</key>
+      <integer>-95</integer>
       <key>utilde</key>
       <integer>-70</integer>
       <key>v</key>
@@ -852,58 +854,58 @@
     <key>Ycircumflex</key>
     <dict>
       <key>Ccircumflex</key>
-      <integer>-25</integer>
+      <integer>-40</integer>
       <key>Gcircumflex</key>
-      <integer>-45</integer>
+      <integer>-60</integer>
       <key>Jcircumflex</key>
-      <integer>65</integer>
-      <key>adieresis</key>
-      <integer>-65</integer>
-      <key>atilde</key>
-      <integer>-55</integer>
-      <key>ccaron</key>
-      <integer>20</integer>
-      <key>ccircumflex</key>
-      <integer>10</integer>
-      <key>ecaron</key>
-      <integer>-20</integer>
-      <key>edieresis</key>
-      <integer>-70</integer>
-      <key>emacron</key>
-      <integer>-95</integer>
-      <key>gcircumflex</key>
-      <integer>-20</integer>
-      <key>ncaron</key>
       <integer>-10</integer>
-      <key>ntilde</key>
-      <integer>-50</integer>
-      <key>odieresis</key>
-      <integer>-90</integer>
-      <key>ohungarumlaut</key>
-      <integer>-90</integer>
-      <key>otilde</key>
+      <key>adieresis</key>
       <integer>-80</integer>
+      <key>atilde</key>
+      <integer>-70</integer>
+      <key>ccaron</key>
+      <integer>5</integer>
+      <key>ccircumflex</key>
+      <integer>-5</integer>
+      <key>ecaron</key>
+      <integer>-30</integer>
+      <key>edieresis</key>
+      <integer>-85</integer>
+      <key>gcircumflex</key>
+      <integer>-35</integer>
+      <key>ncaron</key>
+      <integer>-20</integer>
+      <key>ntilde</key>
+      <integer>-65</integer>
+      <key>odieresis</key>
+      <integer>-105</integer>
+      <key>ohungarumlaut</key>
+      <integer>-105</integer>
+      <key>otilde</key>
+      <integer>-90</integer>
       <key>racute</key>
-      <integer>-85</integer>
+      <integer>-95</integer>
       <key>rcaron</key>
-      <integer>65</integer>
+      <integer>50</integer>
       <key>scaron</key>
-      <integer>20</integer>
+      <integer>5</integer>
       <key>scircumflex</key>
-      <integer>10</integer>
+      <integer>-5</integer>
       <key>udieresis</key>
-      <integer>-60</integer>
-      <key>uhungarumlaut</key>
-      <integer>-60</integer>
-      <key>umacron</key>
-      <integer>-85</integer>
-      <key>utilde</key>
       <integer>-75</integer>
+      <key>uhungarumlaut</key>
+      <integer>-75</integer>
+      <key>umacron</key>
+      <integer>-100</integer>
+      <key>utilde</key>
+      <integer>-90</integer>
     </dict>
     <key>Ydieresis</key>
     <dict>
       <key>Jcircumflex</key>
-      <integer>-25</integer>
+      <integer>-85</integer>
+      <key>acircumflex</key>
+      <integer>-115</integer>
       <key>adieresis</key>
       <integer>-55</integer>
       <key>amacron</key>
@@ -914,14 +916,24 @@
       <integer>-25</integer>
       <key>ccircumflex</key>
       <integer>20</integer>
+      <key>ebreve</key>
+      <integer>-105</integer>
       <key>ecaron</key>
       <integer>-60</integer>
       <key>edieresis</key>
       <integer>-65</integer>
       <key>emacron</key>
       <integer>-85</integer>
+      <key>gbreve</key>
+      <integer>-100</integer>
       <key>gcircumflex</key>
       <integer>-15</integer>
+      <key>m</key>
+      <integer>-95</integer>
+      <key>n</key>
+      <integer>-95</integer>
+      <key>nacute</key>
+      <integer>-95</integer>
       <key>ncaron</key>
       <integer>-50</integer>
       <key>ntilde</key>
@@ -930,8 +942,14 @@
       <integer>-80</integer>
       <key>ohungarumlaut</key>
       <integer>-80</integer>
+      <key>omacron</key>
+      <integer>-105</integer>
       <key>otilde</key>
       <integer>-70</integer>
+      <key>p</key>
+      <integer>-95</integer>
+      <key>r</key>
+      <integer>-95</integer>
       <key>racute</key>
       <integer>-75</integer>
       <key>rcaron</key>
@@ -940,12 +958,30 @@
       <integer>-20</integer>
       <key>scircumflex</key>
       <integer>20</integer>
+      <key>u</key>
+      <integer>-95</integer>
+      <key>uacute</key>
+      <integer>-95</integer>
+      <key>ubreve</key>
+      <integer>-95</integer>
+      <key>ucircumflex</key>
+      <integer>-95</integer>
       <key>udieresis</key>
       <integer>-55</integer>
+      <key>ugrave</key>
+      <integer>-95</integer>
       <key>uhungarumlaut</key>
       <integer>-50</integer>
       <key>umacron</key>
       <integer>-75</integer>
+      <key>uni0146</key>
+      <integer>-95</integer>
+      <key>uni0157</key>
+      <integer>-95</integer>
+      <key>uogonek</key>
+      <integer>-95</integer>
+      <key>uring</key>
+      <integer>-95</integer>
       <key>utilde</key>
       <integer>-70</integer>
       <key>v</key>
@@ -953,50 +989,46 @@
     </dict>
     <key>Ygrave</key>
     <dict>
-      <key>Jcircumflex</key>
-      <integer>-80</integer>
       <key>adieresis</key>
-      <integer>-65</integer>
-      <key>atilde</key>
-      <integer>-55</integer>
-      <key>ccaron</key>
-      <integer>-30</integer>
-      <key>ccircumflex</key>
-      <integer>10</integer>
-      <key>ecaron</key>
-      <integer>-70</integer>
-      <key>edieresis</key>
-      <integer>-70</integer>
-      <key>emacron</key>
-      <integer>-95</integer>
-      <key>gcircumflex</key>
-      <integer>-20</integer>
-      <key>ncaron</key>
-      <integer>-60</integer>
-      <key>ntilde</key>
-      <integer>-50</integer>
-      <key>odieresis</key>
-      <integer>-90</integer>
-      <key>ohungarumlaut</key>
-      <integer>-90</integer>
-      <key>otilde</key>
       <integer>-80</integer>
+      <key>atilde</key>
+      <integer>-70</integer>
+      <key>ccaron</key>
+      <integer>-45</integer>
+      <key>ccircumflex</key>
+      <integer>-5</integer>
+      <key>ecaron</key>
+      <integer>-80</integer>
+      <key>edieresis</key>
+      <integer>-85</integer>
+      <key>gcircumflex</key>
+      <integer>-35</integer>
+      <key>ncaron</key>
+      <integer>-70</integer>
+      <key>ntilde</key>
+      <integer>-65</integer>
+      <key>odieresis</key>
+      <integer>-105</integer>
+      <key>ohungarumlaut</key>
+      <integer>-105</integer>
+      <key>otilde</key>
+      <integer>-90</integer>
       <key>racute</key>
-      <integer>-85</integer>
+      <integer>-95</integer>
       <key>rcaron</key>
-      <integer>15</integer>
+      <integer>0</integer>
       <key>scaron</key>
-      <integer>-30</integer>
+      <integer>-45</integer>
       <key>scircumflex</key>
-      <integer>10</integer>
+      <integer>-5</integer>
       <key>udieresis</key>
-      <integer>-60</integer>
-      <key>uhungarumlaut</key>
-      <integer>-60</integer>
-      <key>umacron</key>
-      <integer>-85</integer>
-      <key>utilde</key>
       <integer>-75</integer>
+      <key>uhungarumlaut</key>
+      <integer>-75</integer>
+      <key>umacron</key>
+      <integer>-100</integer>
+      <key>utilde</key>
+      <integer>-90</integer>
     </dict>
     <key>emdash</key>
     <dict>
@@ -1014,6 +1046,23 @@
       <key>itilde</key>
       <integer>55</integer>
     </dict>
+    <key>gcircumflex</key>
+    <dict>
+      <key>jcircumflex</key>
+      <integer>55</integer>
+    </dict>
+    <key>j</key>
+    <dict>
+      <key>jcircumflex</key>
+      <integer>65</integer>
+    </dict>
+    <key>jcircumflex</key>
+    <dict>
+      <key>j</key>
+      <integer>65</integer>
+      <key>jcircumflex</key>
+      <integer>250</integer>
+    </dict>
     <key>k</key>
     <dict>
       <key>oslash</key>
@@ -1022,54 +1071,56 @@
     <key>public.kern1.A</key>
     <dict>
       <key>public.kern2.C</key>
-      <integer>-35</integer>
+      <integer>-45</integer>
       <key>public.kern2.G</key>
-      <integer>-35</integer>
+      <integer>-45</integer>
       <key>public.kern2.O</key>
-      <integer>-45</integer>
-      <key>public.kern2.Q</key>
-      <integer>-45</integer>
-      <key>public.kern2.T</key>
-      <integer>-105</integer>
-      <key>public.kern2.U</key>
-      <integer>-30</integer>
-      <key>public.kern2.V</key>
-      <integer>-75</integer>
-      <key>public.kern2.W</key>
       <integer>-50</integer>
+      <key>public.kern2.Q</key>
+      <integer>-50</integer>
+      <key>public.kern2.T</key>
+      <integer>-115</integer>
+      <key>public.kern2.U</key>
+      <integer>-40</integer>
+      <key>public.kern2.V</key>
+      <integer>-95</integer>
+      <key>public.kern2.W</key>
+      <integer>-70</integer>
       <key>public.kern2.Y</key>
-      <integer>-100</integer>
+      <integer>-115</integer>
       <key>public.kern2.quotedbl</key>
       <integer>-115</integer>
       <key>public.kern2.quotedblleft</key>
-      <integer>-40</integer>
+      <integer>-55</integer>
       <key>public.kern2.quotedblright</key>
-      <integer>-40</integer>
+      <integer>-55</integer>
       <key>public.kern2.quoteleft</key>
-      <integer>-70</integer>
+      <integer>-80</integer>
       <key>public.kern2.quoteright</key>
-      <integer>-70</integer>
+      <integer>-85</integer>
       <key>public.kern2.quotesingle</key>
       <integer>-115</integer>
-      <key>public.kern2.v</key>
-      <integer>-40</integer>
-      <key>public.kern2.w</key>
+      <key>public.kern2.t</key>
       <integer>-25</integer>
+      <key>public.kern2.v</key>
+      <integer>-50</integer>
+      <key>public.kern2.w</key>
+      <integer>-35</integer>
       <key>public.kern2.y</key>
-      <integer>-45</integer>
+      <integer>-50</integer>
     </dict>
     <key>public.kern1.D</key>
     <dict>
       <key>public.kern2.A</key>
-      <integer>-40</integer>
+      <integer>-45</integer>
       <key>public.kern2.T</key>
-      <integer>-50</integer>
+      <integer>-65</integer>
       <key>public.kern2.V</key>
-      <integer>-50</integer>
+      <integer>-55</integer>
       <key>public.kern2.W</key>
-      <integer>-30</integer>
+      <integer>-40</integer>
       <key>public.kern2.Y</key>
-      <integer>-75</integer>
+      <integer>-85</integer>
       <key>public.kern2.comma</key>
       <integer>-90</integer>
       <key>public.kern2.period</key>
@@ -1084,7 +1135,7 @@
       <key>public.kern2.A</key>
       <integer>-120</integer>
       <key>public.kern2.J</key>
-      <integer>-115</integer>
+      <integer>-125</integer>
       <key>public.kern2.a</key>
       <integer>-130</integer>
       <key>public.kern2.comma</key>
@@ -1107,52 +1158,52 @@
     <key>public.kern1.K</key>
     <dict>
       <key>public.kern2.C</key>
-      <integer>-50</integer>
+      <integer>-60</integer>
       <key>public.kern2.G</key>
-      <integer>-55</integer>
+      <integer>-65</integer>
       <key>public.kern2.O</key>
-      <integer>-65</integer>
-      <key>public.kern2.Q</key>
-      <integer>-65</integer>
-      <key>public.kern2.e</key>
-      <integer>-65</integer>
-      <key>public.kern2.emdash</key>
       <integer>-75</integer>
-      <key>public.kern2.endash</key>
-      <integer>-90</integer>
-      <key>public.kern2.hyphen</key>
-      <integer>-100</integer>
-      <key>public.kern2.o</key>
-      <integer>-65</integer>
-      <key>public.kern2.u</key>
-      <integer>-55</integer>
-      <key>public.kern2.v</key>
-      <integer>-85</integer>
-      <key>public.kern2.w</key>
+      <key>public.kern2.Q</key>
+      <integer>-75</integer>
+      <key>public.kern2.e</key>
       <integer>-70</integer>
+      <key>public.kern2.emdash</key>
+      <integer>-90</integer>
+      <key>public.kern2.endash</key>
+      <integer>-100</integer>
+      <key>public.kern2.hyphen</key>
+      <integer>-115</integer>
+      <key>public.kern2.o</key>
+      <integer>-70</integer>
+      <key>public.kern2.u</key>
+      <integer>-65</integer>
+      <key>public.kern2.v</key>
+      <integer>-95</integer>
+      <key>public.kern2.w</key>
+      <integer>-80</integer>
       <key>public.kern2.y</key>
-      <integer>-85</integer>
+      <integer>-95</integer>
     </dict>
     <key>public.kern1.L</key>
     <dict>
       <key>public.kern2.C</key>
-      <integer>-45</integer>
+      <integer>-60</integer>
       <key>public.kern2.G</key>
-      <integer>-50</integer>
+      <integer>-65</integer>
       <key>public.kern2.O</key>
-      <integer>-60</integer>
+      <integer>-75</integer>
       <key>public.kern2.Q</key>
-      <integer>-60</integer>
+      <integer>-75</integer>
       <key>public.kern2.T</key>
-      <integer>-120</integer>
+      <integer>-125</integer>
       <key>public.kern2.U</key>
-      <integer>-55</integer>
+      <integer>-65</integer>
       <key>public.kern2.V</key>
-      <integer>-120</integer>
+      <integer>-125</integer>
       <key>public.kern2.W</key>
       <integer>-115</integer>
       <key>public.kern2.Y</key>
-      <integer>-120</integer>
+      <integer>-125</integer>
       <key>public.kern2.quotedbl</key>
       <integer>-130</integer>
       <key>public.kern2.quotedblleft</key>
@@ -1166,26 +1217,26 @@
       <key>public.kern2.quotesingle</key>
       <integer>-130</integer>
       <key>public.kern2.v</key>
-      <integer>-100</integer>
+      <integer>-110</integer>
       <key>public.kern2.w</key>
-      <integer>-75</integer>
+      <integer>-85</integer>
       <key>public.kern2.y</key>
       <integer>-110</integer>
     </dict>
     <key>public.kern1.O</key>
     <dict>
       <key>public.kern2.A</key>
-      <integer>-45</integer>
+      <integer>-50</integer>
       <key>public.kern2.T</key>
-      <integer>-60</integer>
+      <integer>-75</integer>
       <key>public.kern2.V</key>
-      <integer>-55</integer>
-      <key>public.kern2.W</key>
-      <integer>-35</integer>
-      <key>public.kern2.X</key>
       <integer>-60</integer>
+      <key>public.kern2.W</key>
+      <integer>-45</integer>
+      <key>public.kern2.X</key>
+      <integer>-70</integer>
       <key>public.kern2.Y</key>
-      <integer>-80</integer>
+      <integer>-85</integer>
       <key>public.kern2.comma</key>
       <integer>-100</integer>
       <key>public.kern2.period</key>
@@ -1198,9 +1249,9 @@
     <key>public.kern1.P</key>
     <dict>
       <key>public.kern2.A</key>
-      <integer>-80</integer>
+      <integer>-85</integer>
       <key>public.kern2.J</key>
-      <integer>-90</integer>
+      <integer>-110</integer>
       <key>public.kern2.a</key>
       <integer>-70</integer>
       <key>public.kern2.comma</key>
@@ -1219,275 +1270,275 @@
     <key>public.kern1.T</key>
     <dict>
       <key>public.kern2.A</key>
-      <integer>-105</integer>
-      <key>public.kern2.C</key>
-      <integer>-45</integer>
-      <key>public.kern2.G</key>
-      <integer>-50</integer>
-      <key>public.kern2.J</key>
-      <integer>-100</integer>
-      <key>public.kern2.O</key>
-      <integer>-60</integer>
-      <key>public.kern2.Q</key>
-      <integer>-60</integer>
-      <key>public.kern2.a</key>
-      <integer>-120</integer>
-      <key>public.kern2.c</key>
-      <integer>-110</integer>
-      <key>public.kern2.colon</key>
-      <integer>-120</integer>
-      <key>public.kern2.comma</key>
-      <integer>-120</integer>
-      <key>public.kern2.d</key>
-      <integer>-110</integer>
-      <key>public.kern2.e</key>
-      <integer>-110</integer>
-      <key>public.kern2.emdash</key>
       <integer>-115</integer>
+      <key>public.kern2.C</key>
+      <integer>-60</integer>
+      <key>public.kern2.G</key>
+      <integer>-65</integer>
+      <key>public.kern2.J</key>
+      <integer>-115</integer>
+      <key>public.kern2.O</key>
+      <integer>-75</integer>
+      <key>public.kern2.Q</key>
+      <integer>-75</integer>
+      <key>public.kern2.a</key>
+      <integer>-125</integer>
+      <key>public.kern2.c</key>
+      <integer>-115</integer>
+      <key>public.kern2.colon</key>
+      <integer>-125</integer>
+      <key>public.kern2.comma</key>
+      <integer>-125</integer>
+      <key>public.kern2.d</key>
+      <integer>-115</integer>
+      <key>public.kern2.e</key>
+      <integer>-115</integer>
+      <key>public.kern2.emdash</key>
+      <integer>-120</integer>
       <key>public.kern2.endash</key>
       <integer>-120</integer>
       <key>public.kern2.g</key>
-      <integer>-110</integer>
+      <integer>-115</integer>
       <key>public.kern2.hyphen</key>
       <integer>-120</integer>
       <key>public.kern2.m</key>
-      <integer>-105</integer>
+      <integer>-115</integer>
       <key>public.kern2.n</key>
-      <integer>-105</integer>
+      <integer>-115</integer>
       <key>public.kern2.o</key>
-      <integer>-110</integer>
+      <integer>-115</integer>
       <key>public.kern2.p</key>
-      <integer>-105</integer>
+      <integer>-115</integer>
       <key>public.kern2.period</key>
-      <integer>-120</integer>
+      <integer>-125</integer>
       <key>public.kern2.q</key>
-      <integer>-110</integer>
+      <integer>-115</integer>
       <key>public.kern2.quotedblbase</key>
-      <integer>-120</integer>
+      <integer>-125</integer>
       <key>public.kern2.quotesinglbase</key>
-      <integer>-120</integer>
+      <integer>-125</integer>
       <key>public.kern2.r</key>
-      <integer>-105</integer>
+      <integer>-115</integer>
       <key>public.kern2.s</key>
-      <integer>-120</integer>
+      <integer>-125</integer>
       <key>public.kern2.semicolon</key>
-      <integer>-120</integer>
+      <integer>-125</integer>
       <key>public.kern2.u</key>
-      <integer>-110</integer>
+      <integer>-120</integer>
       <key>public.kern2.v</key>
       <integer>-120</integer>
       <key>public.kern2.w</key>
-      <integer>-115</integer>
+      <integer>-120</integer>
       <key>public.kern2.x</key>
       <integer>-120</integer>
       <key>public.kern2.y</key>
-      <integer>-120</integer>
+      <integer>-125</integer>
       <key>public.kern2.z</key>
-      <integer>-110</integer>
+      <integer>-115</integer>
     </dict>
     <key>public.kern1.V</key>
     <dict>
       <key>public.kern2.A</key>
-      <integer>-75</integer>
+      <integer>-95</integer>
       <key>public.kern2.C</key>
-      <integer>-45</integer>
+      <integer>-55</integer>
       <key>public.kern2.G</key>
-      <integer>-50</integer>
+      <integer>-55</integer>
       <key>public.kern2.J</key>
-      <integer>-80</integer>
+      <integer>-115</integer>
       <key>public.kern2.O</key>
-      <integer>-55</integer>
+      <integer>-60</integer>
       <key>public.kern2.Q</key>
-      <integer>-55</integer>
+      <integer>-60</integer>
       <key>public.kern2.a</key>
-      <integer>-100</integer>
+      <integer>-105</integer>
       <key>public.kern2.c</key>
-      <integer>-70</integer>
+      <integer>-75</integer>
       <key>public.kern2.colon</key>
-      <integer>-85</integer>
-      <key>public.kern2.comma</key>
-      <integer>-120</integer>
-      <key>public.kern2.d</key>
-      <integer>-70</integer>
-      <key>public.kern2.e</key>
-      <integer>-70</integer>
-      <key>public.kern2.emdash</key>
-      <integer>-90</integer>
-      <key>public.kern2.endash</key>
       <integer>-100</integer>
+      <key>public.kern2.comma</key>
+      <integer>-125</integer>
+      <key>public.kern2.d</key>
+      <integer>-75</integer>
+      <key>public.kern2.e</key>
+      <integer>-80</integer>
+      <key>public.kern2.emdash</key>
+      <integer>-100</integer>
+      <key>public.kern2.endash</key>
+      <integer>-110</integer>
       <key>public.kern2.hyphen</key>
       <integer>-110</integer>
       <key>public.kern2.o</key>
-      <integer>-75</integer>
-      <key>public.kern2.period</key>
-      <integer>-120</integer>
-      <key>public.kern2.q</key>
-      <integer>-70</integer>
-      <key>public.kern2.quotedblbase</key>
-      <integer>-120</integer>
-      <key>public.kern2.quotesinglbase</key>
-      <integer>-120</integer>
-      <key>public.kern2.r</key>
-      <integer>-60</integer>
-      <key>public.kern2.s</key>
       <integer>-80</integer>
-      <key>public.kern2.semicolon</key>
+      <key>public.kern2.period</key>
+      <integer>-125</integer>
+      <key>public.kern2.q</key>
+      <integer>-75</integer>
+      <key>public.kern2.quotedblbase</key>
+      <integer>-125</integer>
+      <key>public.kern2.quotesinglbase</key>
+      <integer>-125</integer>
+      <key>public.kern2.r</key>
+      <integer>-70</integer>
+      <key>public.kern2.s</key>
       <integer>-85</integer>
+      <key>public.kern2.semicolon</key>
+      <integer>-100</integer>
       <key>public.kern2.u</key>
-      <integer>-60</integer>
+      <integer>-70</integer>
     </dict>
     <key>public.kern1.W</key>
     <dict>
       <key>public.kern2.A</key>
-      <integer>-50</integer>
+      <integer>-70</integer>
       <key>public.kern2.C</key>
-      <integer>-25</integer>
+      <integer>-35</integer>
       <key>public.kern2.G</key>
-      <integer>-30</integer>
+      <integer>-40</integer>
       <key>public.kern2.J</key>
-      <integer>-55</integer>
+      <integer>-105</integer>
       <key>public.kern2.O</key>
-      <integer>-35</integer>
+      <integer>-45</integer>
       <key>public.kern2.Q</key>
-      <integer>-35</integer>
+      <integer>-45</integer>
       <key>public.kern2.a</key>
-      <integer>-75</integer>
+      <integer>-85</integer>
       <key>public.kern2.c</key>
-      <integer>-45</integer>
+      <integer>-50</integer>
       <key>public.kern2.comma</key>
-      <integer>-110</integer>
+      <integer>-115</integer>
       <key>public.kern2.d</key>
-      <integer>-40</integer>
+      <integer>-50</integer>
       <key>public.kern2.e</key>
-      <integer>-45</integer>
+      <integer>-55</integer>
       <key>public.kern2.emdash</key>
-      <integer>-50</integer>
-      <key>public.kern2.endash</key>
       <integer>-65</integer>
+      <key>public.kern2.endash</key>
+      <integer>-80</integer>
       <key>public.kern2.hyphen</key>
-      <integer>-75</integer>
+      <integer>-90</integer>
       <key>public.kern2.o</key>
-      <integer>-50</integer>
+      <integer>-55</integer>
       <key>public.kern2.period</key>
-      <integer>-110</integer>
+      <integer>-115</integer>
       <key>public.kern2.q</key>
-      <integer>-40</integer>
+      <integer>-50</integer>
       <key>public.kern2.quotedblbase</key>
-      <integer>-110</integer>
+      <integer>-115</integer>
       <key>public.kern2.quotesinglbase</key>
-      <integer>-110</integer>
+      <integer>-115</integer>
       <key>public.kern2.r</key>
-      <integer>-30</integer>
+      <integer>-40</integer>
       <key>public.kern2.s</key>
-      <integer>-60</integer>
+      <integer>-65</integer>
       <key>public.kern2.u</key>
-      <integer>-35</integer>
+      <integer>-45</integer>
     </dict>
     <key>public.kern1.X</key>
     <dict>
       <key>public.kern2.C</key>
-      <integer>-50</integer>
+      <integer>-60</integer>
       <key>public.kern2.G</key>
-      <integer>-55</integer>
+      <integer>-65</integer>
       <key>public.kern2.O</key>
-      <integer>-65</integer>
+      <integer>-70</integer>
       <key>public.kern2.Q</key>
-      <integer>-65</integer>
+      <integer>-70</integer>
       <key>public.kern2.e</key>
-      <integer>-65</integer>
+      <integer>-75</integer>
       <key>public.kern2.emdash</key>
-      <integer>-90</integer>
-      <key>public.kern2.endash</key>
       <integer>-105</integer>
+      <key>public.kern2.endash</key>
+      <integer>-115</integer>
       <key>public.kern2.hyphen</key>
       <integer>-115</integer>
       <key>public.kern2.o</key>
-      <integer>-70</integer>
+      <integer>-75</integer>
     </dict>
     <key>public.kern1.Y</key>
     <dict>
       <key>public.kern2.A</key>
-      <integer>-100</integer>
-      <key>public.kern2.C</key>
-      <integer>-75</integer>
-      <key>public.kern2.G</key>
-      <integer>-75</integer>
-      <key>public.kern2.J</key>
-      <integer>-95</integer>
-      <key>public.kern2.O</key>
-      <integer>-80</integer>
-      <key>public.kern2.Q</key>
-      <integer>-80</integer>
-      <key>public.kern2.a</key>
       <integer>-115</integer>
+      <key>public.kern2.C</key>
+      <integer>-80</integer>
+      <key>public.kern2.G</key>
+      <integer>-85</integer>
+      <key>public.kern2.J</key>
+      <integer>-120</integer>
+      <key>public.kern2.O</key>
+      <integer>-85</integer>
+      <key>public.kern2.Q</key>
+      <integer>-85</integer>
+      <key>public.kern2.a</key>
+      <integer>-120</integer>
       <key>public.kern2.c</key>
-      <integer>-100</integer>
+      <integer>-110</integer>
       <key>public.kern2.colon</key>
-      <integer>-105</integer>
+      <integer>-110</integer>
       <key>public.kern2.comma</key>
       <integer>-125</integer>
       <key>public.kern2.d</key>
-      <integer>-100</integer>
+      <integer>-110</integer>
       <key>public.kern2.e</key>
-      <integer>-105</integer>
+      <integer>-110</integer>
       <key>public.kern2.emdash</key>
-      <integer>-115</integer>
+      <integer>-120</integer>
       <key>public.kern2.endash</key>
       <integer>-120</integer>
       <key>public.kern2.g</key>
-      <integer>-100</integer>
+      <integer>-110</integer>
       <key>public.kern2.hyphen</key>
-      <integer>-120</integer>
+      <integer>-125</integer>
       <key>public.kern2.m</key>
-      <integer>-95</integer>
+      <integer>-100</integer>
       <key>public.kern2.n</key>
-      <integer>-95</integer>
+      <integer>-100</integer>
       <key>public.kern2.o</key>
-      <integer>-105</integer>
+      <integer>-110</integer>
       <key>public.kern2.p</key>
-      <integer>-95</integer>
+      <integer>-100</integer>
       <key>public.kern2.period</key>
       <integer>-125</integer>
       <key>public.kern2.q</key>
-      <integer>-100</integer>
+      <integer>-110</integer>
       <key>public.kern2.quotedblbase</key>
       <integer>-125</integer>
       <key>public.kern2.quotesinglbase</key>
       <integer>-125</integer>
       <key>public.kern2.r</key>
-      <integer>-95</integer>
+      <integer>-100</integer>
       <key>public.kern2.s</key>
-      <integer>-105</integer>
+      <integer>-110</integer>
       <key>public.kern2.semicolon</key>
-      <integer>-105</integer>
+      <integer>-110</integer>
       <key>public.kern2.u</key>
-      <integer>-95</integer>
+      <integer>-105</integer>
       <key>public.kern2.v</key>
-      <integer>-70</integer>
+      <integer>-80</integer>
     </dict>
     <key>public.kern1.emdash</key>
     <dict>
       <key>public.kern2.T</key>
-      <integer>-115</integer>
+      <integer>-120</integer>
       <key>public.kern2.V</key>
-      <integer>-85</integer>
+      <integer>-100</integer>
       <key>public.kern2.W</key>
-      <integer>-50</integer>
+      <integer>-65</integer>
       <key>public.kern2.X</key>
-      <integer>-90</integer>
+      <integer>-105</integer>
       <key>public.kern2.Y</key>
-      <integer>-115</integer>
+      <integer>-120</integer>
     </dict>
     <key>public.kern1.endash</key>
     <dict>
       <key>public.kern2.T</key>
       <integer>-120</integer>
       <key>public.kern2.V</key>
-      <integer>-100</integer>
+      <integer>-110</integer>
       <key>public.kern2.W</key>
-      <integer>-65</integer>
+      <integer>-80</integer>
       <key>public.kern2.X</key>
-      <integer>-105</integer>
+      <integer>-115</integer>
       <key>public.kern2.Y</key>
       <integer>-120</integer>
     </dict>
@@ -1508,6 +1559,11 @@
       <key>public.kern2.quotesinglbase</key>
       <integer>-110</integer>
     </dict>
+    <key>public.kern1.g</key>
+    <dict>
+      <key>public.kern2.j</key>
+      <integer>45</integer>
+    </dict>
     <key>public.kern1.hyphen</key>
     <dict>
       <key>public.kern2.T</key>
@@ -1515,11 +1571,16 @@
       <key>public.kern2.V</key>
       <integer>-110</integer>
       <key>public.kern2.W</key>
-      <integer>-75</integer>
+      <integer>-90</integer>
       <key>public.kern2.X</key>
       <integer>-115</integer>
       <key>public.kern2.Y</key>
-      <integer>-120</integer>
+      <integer>-125</integer>
+    </dict>
+    <key>public.kern1.j</key>
+    <dict>
+      <key>public.kern2.j</key>
+      <integer>45</integer>
     </dict>
     <key>public.kern1.k</key>
     <dict>
@@ -1540,12 +1601,17 @@
       <key>public.kern2.q</key>
       <integer>-20</integer>
     </dict>
+    <key>public.kern1.q</key>
+    <dict>
+      <key>public.kern2.j</key>
+      <integer>70</integer>
+    </dict>
     <key>public.kern1.quotedblleft</key>
     <dict>
       <key>public.kern2.A</key>
-      <integer>-45</integer>
+      <integer>-55</integer>
       <key>public.kern2.J</key>
-      <integer>-70</integer>
+      <integer>-95</integer>
       <key>public.kern2.a</key>
       <integer>-35</integer>
       <key>public.kern2.c</key>
@@ -1564,9 +1630,9 @@
     <key>public.kern1.quoteleft</key>
     <dict>
       <key>public.kern2.A</key>
-      <integer>-65</integer>
+      <integer>-70</integer>
       <key>public.kern2.J</key>
-      <integer>-85</integer>
+      <integer>-110</integer>
       <key>public.kern2.a</key>
       <integer>-65</integer>
       <key>public.kern2.c</key>
@@ -1687,6 +1753,21 @@
       <key>Atilde</key>
       <integer>-35</integer>
     </dict>
+    <key>quoteleft</key>
+    <dict>
+      <key>Aacute</key>
+      <integer>-65</integer>
+      <key>Acircumflex</key>
+      <integer>-65</integer>
+      <key>Adieresis</key>
+      <integer>-65</integer>
+      <key>Agrave</key>
+      <integer>-65</integer>
+      <key>Aring</key>
+      <integer>-65</integer>
+      <key>Atilde</key>
+      <integer>-65</integer>
+    </dict>
     <key>racute</key>
     <dict>
       <key>ccaron</key>
@@ -1744,13 +1825,13 @@
     <key>uni0136</key>
     <dict>
       <key>Oslash</key>
-      <integer>-15</integer>
-      <key>oslash</key>
-      <integer>-5</integer>
-      <key>ycircumflex</key>
-      <integer>-5</integer>
-      <key>ydieresis</key>
       <integer>-30</integer>
+      <key>oslash</key>
+      <integer>-15</integer>
+      <key>ycircumflex</key>
+      <integer>-20</integer>
+      <key>ydieresis</key>
+      <integer>-45</integer>
     </dict>
     <key>uni0137</key>
     <dict>
@@ -1760,167 +1841,155 @@
     <key>uni013B</key>
     <dict>
       <key>Oslash</key>
-      <integer>-10</integer>
-      <key>yacute</key>
-      <integer>-100</integer>
-      <key>ydieresis</key>
-      <integer>-100</integer>
+      <integer>-25</integer>
     </dict>
     <key>uni0162</key>
     <dict>
       <key>acircumflex</key>
-      <integer>-90</integer>
-      <key>adieresis</key>
-      <integer>-65</integer>
-      <key>amacron</key>
-      <integer>-115</integer>
-      <key>atilde</key>
-      <integer>-50</integer>
-      <key>cacute</key>
       <integer>-105</integer>
-      <key>ccaron</key>
-      <integer>-30</integer>
-      <key>ccircumflex</key>
-      <integer>35</integer>
-      <key>ecaron</key>
+      <key>adieresis</key>
+      <integer>-75</integer>
+      <key>atilde</key>
       <integer>-65</integer>
+      <key>ccaron</key>
+      <integer>-40</integer>
+      <key>ccircumflex</key>
+      <integer>20</integer>
+      <key>ecaron</key>
+      <integer>-80</integer>
       <key>ecircumflex</key>
-      <integer>-95</integer>
+      <integer>-110</integer>
       <key>edieresis</key>
-      <integer>-70</integer>
+      <integer>-80</integer>
       <key>emacron</key>
-      <integer>-90</integer>
-      <key>gbreve</key>
       <integer>-105</integer>
       <key>gcircumflex</key>
-      <integer>5</integer>
-      <key>ncaron</key>
-      <integer>-55</integer>
-      <key>ntilde</key>
-      <integer>-50</integer>
-      <key>odieresis</key>
-      <integer>-85</integer>
-      <key>ohungarumlaut</key>
-      <integer>-65</integer>
-      <key>otilde</key>
-      <integer>-75</integer>
-      <key>racute</key>
-      <integer>-60</integer>
-      <key>rcaron</key>
-      <integer>15</integer>
-      <key>sacute</key>
-      <integer>-105</integer>
-      <key>scaron</key>
-      <integer>-30</integer>
-      <key>scircumflex</key>
-      <integer>35</integer>
-      <key>ubreve</key>
-      <integer>-100</integer>
-      <key>ucircumflex</key>
-      <integer>-85</integer>
-      <key>udieresis</key>
-      <integer>-60</integer>
-      <key>uhungarumlaut</key>
-      <integer>-35</integer>
-      <key>umacron</key>
-      <integer>-80</integer>
-      <key>utilde</key>
-      <integer>-75</integer>
-      <key>wcircumflex</key>
-      <integer>-95</integer>
-      <key>yacute</key>
-      <integer>-90</integer>
-      <key>ycircumflex</key>
-      <integer>30</integer>
-      <key>ydieresis</key>
-      <integer>-25</integer>
-      <key>zacute</key>
-      <integer>-85</integer>
-      <key>zcaron</key>
       <integer>-10</integer>
+      <key>ncaron</key>
+      <integer>-70</integer>
+      <key>ntilde</key>
+      <integer>-60</integer>
+      <key>odieresis</key>
+      <integer>-100</integer>
+      <key>ohungarumlaut</key>
+      <integer>-80</integer>
+      <key>otilde</key>
+      <integer>-90</integer>
+      <key>racute</key>
+      <integer>-75</integer>
+      <key>rcaron</key>
+      <integer>5</integer>
+      <key>sacute</key>
+      <integer>-115</integer>
+      <key>scaron</key>
+      <integer>-40</integer>
+      <key>scircumflex</key>
+      <integer>20</integer>
+      <key>ubreve</key>
+      <integer>-115</integer>
+      <key>ucircumflex</key>
+      <integer>-100</integer>
+      <key>udieresis</key>
+      <integer>-70</integer>
+      <key>uhungarumlaut</key>
+      <integer>-50</integer>
+      <key>umacron</key>
+      <integer>-95</integer>
+      <key>utilde</key>
+      <integer>-90</integer>
+      <key>wcircumflex</key>
+      <integer>-110</integer>
+      <key>yacute</key>
+      <integer>-105</integer>
+      <key>ycircumflex</key>
+      <integer>20</integer>
+      <key>ydieresis</key>
+      <integer>-40</integer>
+      <key>zacute</key>
+      <integer>-100</integer>
+      <key>zcaron</key>
+      <integer>-25</integer>
     </dict>
     <key>uni021A</key>
     <dict>
       <key>acircumflex</key>
-      <integer>-90</integer>
-      <key>adieresis</key>
-      <integer>-65</integer>
-      <key>amacron</key>
-      <integer>-115</integer>
-      <key>atilde</key>
-      <integer>-50</integer>
-      <key>cacute</key>
       <integer>-105</integer>
-      <key>ccaron</key>
-      <integer>-30</integer>
-      <key>ccircumflex</key>
-      <integer>35</integer>
-      <key>ecaron</key>
+      <key>adieresis</key>
+      <integer>-75</integer>
+      <key>atilde</key>
       <integer>-65</integer>
+      <key>ccaron</key>
+      <integer>-40</integer>
+      <key>ccircumflex</key>
+      <integer>20</integer>
+      <key>ecaron</key>
+      <integer>-80</integer>
       <key>ecircumflex</key>
-      <integer>-95</integer>
+      <integer>-110</integer>
       <key>edieresis</key>
-      <integer>-70</integer>
+      <integer>-80</integer>
       <key>emacron</key>
-      <integer>-90</integer>
-      <key>gbreve</key>
       <integer>-105</integer>
       <key>gcircumflex</key>
-      <integer>5</integer>
-      <key>ncaron</key>
-      <integer>-55</integer>
-      <key>ntilde</key>
-      <integer>-50</integer>
-      <key>odieresis</key>
-      <integer>-85</integer>
-      <key>ohungarumlaut</key>
-      <integer>-65</integer>
-      <key>otilde</key>
-      <integer>-75</integer>
-      <key>racute</key>
-      <integer>-60</integer>
-      <key>rcaron</key>
-      <integer>15</integer>
-      <key>sacute</key>
-      <integer>-105</integer>
-      <key>scaron</key>
-      <integer>-30</integer>
-      <key>scircumflex</key>
-      <integer>35</integer>
-      <key>ubreve</key>
-      <integer>-100</integer>
-      <key>ucircumflex</key>
-      <integer>-85</integer>
-      <key>udieresis</key>
-      <integer>-60</integer>
-      <key>uhungarumlaut</key>
-      <integer>-35</integer>
-      <key>umacron</key>
-      <integer>-80</integer>
-      <key>utilde</key>
-      <integer>-75</integer>
-      <key>wcircumflex</key>
-      <integer>-95</integer>
-      <key>yacute</key>
-      <integer>-90</integer>
-      <key>ycircumflex</key>
-      <integer>30</integer>
-      <key>ydieresis</key>
-      <integer>-25</integer>
-      <key>zacute</key>
-      <integer>-85</integer>
-      <key>zcaron</key>
       <integer>-10</integer>
+      <key>ncaron</key>
+      <integer>-70</integer>
+      <key>ntilde</key>
+      <integer>-60</integer>
+      <key>odieresis</key>
+      <integer>-100</integer>
+      <key>ohungarumlaut</key>
+      <integer>-80</integer>
+      <key>otilde</key>
+      <integer>-90</integer>
+      <key>racute</key>
+      <integer>-75</integer>
+      <key>rcaron</key>
+      <integer>5</integer>
+      <key>sacute</key>
+      <integer>-115</integer>
+      <key>scaron</key>
+      <integer>-40</integer>
+      <key>scircumflex</key>
+      <integer>20</integer>
+      <key>ubreve</key>
+      <integer>-115</integer>
+      <key>ucircumflex</key>
+      <integer>-100</integer>
+      <key>udieresis</key>
+      <integer>-70</integer>
+      <key>uhungarumlaut</key>
+      <integer>-50</integer>
+      <key>umacron</key>
+      <integer>-95</integer>
+      <key>utilde</key>
+      <integer>-90</integer>
+      <key>wcircumflex</key>
+      <integer>-110</integer>
+      <key>yacute</key>
+      <integer>-105</integer>
+      <key>ycircumflex</key>
+      <integer>20</integer>
+      <key>ydieresis</key>
+      <integer>-40</integer>
+      <key>zacute</key>
+      <integer>-100</integer>
+      <key>zcaron</key>
+      <integer>-25</integer>
     </dict>
     <key>ycircumflex</key>
     <dict>
       <key>ccircumflex</key>
       <integer>40</integer>
+      <key>jcircumflex</key>
+      <integer>110</integer>
     </dict>
     <key>ydieresis</key>
     <dict>
       <key>ccircumflex</key>
       <integer>-20</integer>
+      <key>jcircumflex</key>
+      <integer>50</integer>
     </dict>
   </dict>
 </plist>

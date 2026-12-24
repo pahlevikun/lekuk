@@ -18,6 +18,14 @@ SemiBold (121) and Bold (136), each upright and slanted, with
 ChangeLog
 ---------
 
+24 December 2026 (Farhan Yuda Pahlevi) Lekuk, capital spacing (unreleased)
+- More room beside the flat-cut tips of A V W X Y T and the right side of K
+  and L, so pairs like APTV, TT and AA no longer look joined at text sizes.
+- J's left sidebearing is counted from the tip of its tail, which grows in the
+  heavier weights and nearly touched R, A and K in Bold.
+- q, g, j, y and p are pushed apart from a following j where the two
+  descenders would touch.
+
 24 December 2026 (Farhan Yuda Pahlevi) Lekuk v1.1.0
 - New licence: PolyForm Noncommercial 1.0.0. Free for noncommercial use;
   commercial use needs a licence from Levidev Studio.

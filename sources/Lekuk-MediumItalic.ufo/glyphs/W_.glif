@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="W" format="2">
-  <advance width="933"/>
+  <advance width="959"/>
   <unicode hex="0057"/>
-  <anchor x="547" y="720" name="top"/>
-  <anchor x="420" y="0" name="bottom"/>
-  <anchor x="634" y="0" name="ogonek"/>
+  <anchor x="560" y="720" name="top"/>
+  <anchor x="433" y="0" name="bottom"/>
+  <anchor x="647" y="0" name="ogonek"/>
   <outline>
     <contour>
-      <point x="102.16237622235155" y="720.0" type="line"/>
-      <point x="163.4551495751474" y="0.0" type="line"/>
-      <point x="267.3351544579599" y="0.0" type="line"/>
-      <point x="514.7270368606213" y="537.2241821289062" type="line"/>
-      <point x="572.6646527489755" y="0.0" type="line"/>
-      <point x="676.544657631788" y="0.0" type="line"/>
-      <point x="991.7483137223516" y="720.0" type="line"/>
-      <point x="887.868308839539" y="720.0" type="line"/>
-      <point x="656.0122616591501" y="190.3857421875" type="line"/>
-      <point x="598.8953474137578" y="720.0" type="line"/>
-      <point x="495.0153425309453" y="720.0" type="line"/>
-      <point x="251.1278317275095" y="190.3857421875" type="line"/>
-      <point x="206.04237347576952" y="720.0" type="line"/>
+      <point x="114.86077622235155" y="720.0" type="line"/>
+      <point x="176.1535495751474" y="0.0" type="line"/>
+      <point x="280.0335544579599" y="0.0" type="line"/>
+      <point x="527.4254368606213" y="537.2241821289062" type="line"/>
+      <point x="585.3630527489755" y="0.0" type="line"/>
+      <point x="689.243057631788" y="0.0" type="line"/>
+      <point x="1004.4467137223515" y="720.0" type="line"/>
+      <point x="900.566708839539" y="720.0" type="line"/>
+      <point x="668.7106616591501" y="190.3857421875" type="line"/>
+      <point x="611.5937474137578" y="720.0" type="line"/>
+      <point x="507.7137425309453" y="720.0" type="line"/>
+      <point x="263.8262317275095" y="190.3857421875" type="line"/>
+      <point x="218.74077347576952" y="720.0" type="line"/>
     </contour>
   </outline>
 </glyph>

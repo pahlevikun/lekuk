@@ -50,7 +50,9 @@ PAIRS = {
     "—": "TVWXY",
 }
 # these may only be pushed apart: the left glyph overhangs, so an accent or a mark can run into it
-OVERHANG_PAIRS = {"f": CLOSE_QUOTES + "?!)]}" + "bhklit", "T": "ltbhk", "r": CLOSE_QUOTES}
+OVERHANG_PAIRS = {"f": CLOSE_QUOTES + "?!)]}" + "bhklit", "T": "ltbhk", "r": CLOSE_QUOTES,
+                  # j's tail tucks under the letter before; next to another descender it can touch (qj in Bold)
+                  "q": "j", "g": "j", "j": "j", "y": "j", "p": "j"}
 
 
 class _Flatten(BasePen):

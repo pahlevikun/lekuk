@@ -99,14 +99,31 @@
     <array>
       <string>f</string>
     </array>
+    <key>public.kern1.g</key>
+    <array>
+      <string>g</string>
+      <string>gcircumflex</string>
+      <string>gbreve</string>
+      <string>gdotaccent</string>
+      <string>uni0123</string>
+    </array>
     <key>public.kern1.hyphen</key>
     <array>
       <string>hyphen</string>
+    </array>
+    <key>public.kern1.j</key>
+    <array>
+      <string>j</string>
+      <string>jcircumflex</string>
     </array>
     <key>public.kern1.k</key>
     <array>
       <string>k</string>
       <string>uni0137</string>
+    </array>
+    <key>public.kern1.q</key>
+    <array>
+      <string>q</string>
     </array>
     <key>public.kern1.quotedblleft</key>
     <array>
@@ -308,6 +325,11 @@
     <key>public.kern2.hyphen</key>
     <array>
       <string>hyphen</string>
+    </array>
+    <key>public.kern2.j</key>
+    <array>
+      <string>j</string>
+      <string>jcircumflex</string>
     </array>
     <key>public.kern2.m</key>
     <array>
