@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tbar" format="2">
+  <advance width="580"/>
+  <unicode hex="0166"/>
+  <outline>
+    <contour>
+      <point x="85.52700596642576" y="660.8271484375" type="line"/>
+      <point x="328.6166055758008" y="660.8271484375" type="line"/>
+      <point x="276.35485546209736" y="364.43603515625" type="line"/>
+      <point x="175.7918519220583" y="364.43603515625" type="line"/>
+      <point x="166.61013883218732" y="312.36395263671875" type="line"/>
+      <point x="267.1731423722264" y="312.36395263671875" type="line"/>
+      <point x="212.0949497216318" y="0.0" type="line"/>
+      <point x="274.0949497216318" y="0.0" type="line"/>
+      <point x="329.1731423722264" y="312.36395263671875" type="line"/>
+      <point x="429.7361611710545" y="312.36395263671875" type="line"/>
+      <point x="438.9178742609255" y="364.43603515625" type="line"/>
+      <point x="338.35485546209736" y="364.43603515625" type="line"/>
+      <point x="390.6166055758008" y="660.8271484375" type="line"/>
+      <point x="633.7062051851758" y="660.8271484375" type="line"/>
+      <point x="644.1399754411016" y="720.0" type="line"/>
+      <point x="95.96077622235156" y="720.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

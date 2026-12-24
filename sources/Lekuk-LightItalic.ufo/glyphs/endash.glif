@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endash" format="2">
+  <advance width="517"/>
+  <unicode hex="2013"/>
+  <outline>
+    <contour>
+      <point x="17.628187324833718" y="246.01361083984375" type="line"/>
+      <point x="492.71684088928686" y="246.01361083984375" type="line"/>
+      <point x="503.1506003830678" y="305.1864013671875" type="line"/>
+      <point x="28.0619468186147" y="305.1864013671875" type="line"/>
+    </contour>
+  </outline>
+</glyph>

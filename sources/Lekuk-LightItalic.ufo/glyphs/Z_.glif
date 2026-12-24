@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Z" format="2">
+  <advance width="582"/>
+  <unicode hex="005A"/>
+  <anchor x="371" y="720" name="top"/>
+  <anchor x="244" y="0" name="bottom"/>
+  <anchor x="478" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="127.6450385819707" y="720.0" type="line"/>
+      <point x="117.21127908818973" y="660.8272094726562" type="line"/>
+      <point x="539.6253072559143" y="660.8272094726562" type="line"/>
+      <point x="-10.07288904869414" y="59.17279815673828" type="line"/>
+      <point x="-20.506649887743222" y="0.0" type="line"/>
+      <point x="509.39990528803804" y="0.0" type="line"/>
+      <point x="519.8336661270871" y="59.17279815673828" type="line"/>
+      <point x="55.02710942542696" y="59.17279815673828" type="line"/>
+      <point x="604.72531335943" y="660.8272094726562" type="line"/>
+      <point x="615.1590728532109" y="720.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

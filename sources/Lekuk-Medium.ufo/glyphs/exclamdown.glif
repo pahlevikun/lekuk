@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclamdown" format="2">
+  <advance width="253"/>
+  <unicode hex="00A1"/>
+  <outline>
+    <contour>
+      <point x="179.6172841796875" y="-190.0" type="line"/>
+      <point x="179.6172841796875" y="318.5299987792969" type="line"/>
+      <point x="73.61727655029297" y="318.5299987792969" type="line"/>
+      <point x="73.61727655029297" y="-190.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="70.9672826538086" y="474.3500061035156" type="curve" smooth="yes"/>
+      <point x="70.9672826538086" y="443.614501953125"/>
+      <point x="95.88178765869141" y="418.70001220703125"/>
+      <point x="126.6172841796875" y="418.70001220703125" type="curve" smooth="yes"/>
+      <point x="157.35277307128905" y="418.70001220703125"/>
+      <point x="182.26727807617186" y="443.614501953125"/>
+      <point x="182.26727807617186" y="474.3500061035156" type="curve" smooth="yes"/>
+      <point x="182.26727807617186" y="505.08551025390625"/>
+      <point x="157.35277307128905" y="530.0"/>
+      <point x="126.6172841796875" y="530.0" type="curve" smooth="yes"/>
+      <point x="95.88178765869141" y="530.0"/>
+      <point x="70.9672826538086" y="505.08551025390625"/>
+    </contour>
+  </outline>
+</glyph>

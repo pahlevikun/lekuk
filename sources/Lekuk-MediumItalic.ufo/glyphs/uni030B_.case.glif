@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni030B.case" format="2">
+  <anchor x="80" y="720" name="_top"/>
+  <anchor x="109" y="882" name="top"/>
+  <outline>
+    <contour>
+      <point x="79.42431883336103" y="792.0" type="line"/>
+      <point x="136.66432051182784" y="792.0" type="line"/>
+      <point x="342.3162153626062" y="914.0" type="line"/>
+      <point x="244.79621109014528" y="914.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="-114.81568665980303" y="792.0" type="line"/>
+      <point x="-57.57568116663897" y="792.0" type="line"/>
+      <point x="148.0762098694422" y="914.0" type="line"/>
+      <point x="50.55620941167852" y="914.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

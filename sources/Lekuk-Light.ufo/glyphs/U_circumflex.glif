@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ucircumflex" format="2">
+  <advance width="717"/>
+  <unicode hex="00DB"/>
+  <outline>
+    <contour>
+      <point x="52.44" y="720.0" type="line"/>
+      <point x="52.44" y="274.4600524902344" type="line"/>
+      <point x="52.441850988715885" y="274.4600524902344" type="line"/>
+      <point x="53.02183294534683" y="117.81270599365234"/>
+      <point x="189.82487243652344" y="-9.0"/>
+      <point x="358.50671142578125" y="-9.0" type="curve" smooth="yes"/>
+      <point x="527.1885656738282" y="-9.0"/>
+      <point x="663.9916357421876" y="117.81270599365234"/>
+      <point x="664.571591796875" y="274.4600524902344" type="curve"/>
+      <point x="664.5734228515626" y="274.4600524902344" type="line"/>
+      <point x="664.5734228515626" y="720.0" type="line"/>
+      <point x="602.5734228515626" y="720.0" type="line"/>
+      <point x="602.5734228515626" y="275.4600524902344" type="line" smooth="yes"/>
+      <point x="602.5734228515626" y="151.03390502929688"/>
+      <point x="493.3047766113281" y="50.17279815673828"/>
+      <point x="358.50671142578125" y="50.17279815673828" type="curve" smooth="yes"/>
+      <point x="223.7086767578125" y="50.17279815673828"/>
+      <point x="114.44" y="151.03390502929688"/>
+      <point x="114.44" y="275.4600524902344" type="curve" smooth="yes"/>
+      <point x="114.44" y="720.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="234.26672119140625" y="782.0" type="line"/>
+      <point x="293.7867254638672" y="782.0" type="line"/>
+      <point x="358.50671142578125" y="862.9459228515625" type="line"/>
+      <point x="423.2267126464844" y="782.0" type="line"/>
+      <point x="482.7467321777344" y="782.0" type="line"/>
+      <point x="389.4571203613281" y="902.0" type="line"/>
+      <point x="327.5563330078125" y="902.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

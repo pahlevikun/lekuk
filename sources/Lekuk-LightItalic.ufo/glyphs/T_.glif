@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="T" format="2">
+  <advance width="588"/>
+  <unicode hex="0054"/>
+  <anchor x="374" y="720" name="top"/>
+  <anchor x="247" y="0" name="bottom"/>
+  <anchor x="247" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="89.72220596642576" y="660.8271484375" type="line"/>
+      <point x="332.8118055758008" y="660.8271484375" type="line"/>
+      <point x="216.2901497216318" y="0.0" type="line"/>
+      <point x="278.2901497216318" y="0.0" type="line"/>
+      <point x="394.8118055758008" y="660.8271484375" type="line"/>
+      <point x="637.9014051851758" y="660.8271484375" type="line"/>
+      <point x="648.3351754411016" y="720.0" type="line"/>
+      <point x="100.15597622235155" y="720.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

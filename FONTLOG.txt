@@ -1,0 +1,59 @@
+FONTLOG for Lekuk
+=================
+
+This file provides detailed information on the Lekuk font software.
+This information should be distributed along with the Lekuk fonts
+and any derivative works.
+
+Basic Font Information
+----------------------
+
+Lekuk is a friendly geometric sans serif with round shoulders, flat
+terminals and corner tails on l, j, t, a and g. It was drawn from scratch
+as parametric geometry (sources/design), not traced or copied from any
+existing typeface. Masters: Light (stem 62), Regular (92), Medium (106),
+SemiBold (121) and Bold (136), each upright and slanted, with
+1000 units per em, cap height 720 and x-height 530.
+
+ChangeLog
+---------
+
+24 December 2026 (Farhan Yuda Pahlevi) Lekuk v1.1.0
+- New licence: PolyForm Noncommercial 1.0.0. Free for noncommercial use;
+  commercial use needs a licence from Levidev Studio.
+- Added Latin accented letters for Central European languages, plus Turkish,
+  Latvian and Lithuanian, dotless j, combining marks and spacing accents.
+- More room beside the flat-cut tips of A V W X Y K L T and v w x y k r.
+- Added STAT tables and one underline thickness for the family.
+- Built fonts, lekuk.css and package.json are in the repository.
+
+24 December 2026 (Farhan Yuda Pahlevi) Lekuk v1.0.3
+- Added kerning for the common pairs in all ten styles, measured from the
+  letter shapes of each weight.
+
+24 December 2026 (Farhan Yuda Pahlevi) Lekuk v1.0.2
+- Added accented letters for Western European languages, with their
+  punctuation and a few symbols (79 characters).
+- Fixed the thin joint of r, which tore open in SemiBold, and a stray
+  corner on the leg of R in Bold.
+
+24 December 2026 (Farhan Yuda Pahlevi) Lekuk v1.0.1
+- Added Light, Medium and SemiBold, and a slanted italic for every weight.
+- Fixed broken joins on Z, z, 1, 2, 3, 4 and 5.
+- Added a short left crossbar to t and f.
+
+24 December 2026 (Farhan Yuda Pahlevi) Lekuk v1.0.0
+- First release. Version set to 1.000. Added the Lekuk mark and brand
+  assets. Glyph outlines and metrics are unchanged from v0.100.
+
+23 December 2026 (Farhan Yuda Pahlevi) Lekuk v0.100
+- Initial repository: Regular and Bold masters exported from the design
+  code to UFO, built with gftools builder. Basic Latin letters, figures
+  and common punctuation. No kerning yet.
+
+Acknowledgements
+----------------
+
+N: Farhan Yuda Pahlevi
+W: https://levidev.studio
+D: Design

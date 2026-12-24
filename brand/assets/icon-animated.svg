@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Lekuk icon, animated"><style>
+.plate{transform-origin:256px 256px;animation:plate 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes plate{0%{transform:scale(.93);opacity:0}8%,92%{transform:scale(1);opacity:1}100%{transform:scale(.93);opacity:0}}
+.gate{animation:gate 5.2s ease-in-out infinite}
+@keyframes gate{0%,10%{opacity:0}16%,84%{opacity:1}90%,100%{opacity:0}}
+.body{transform-box:fill-box;transform-origin:20% 90%;animation:body 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes body{0%,14%{transform:rotate(-38deg);opacity:0}34%,86%{transform:rotate(0);opacity:1}95%,100%{transform:rotate(-38deg);opacity:0}}
+.trace{stroke-dasharray:640 660;animation:trace 5.2s cubic-bezier(.45,0,.2,1) infinite}
+@keyframes trace{0%,34%{stroke-dashoffset:650;opacity:0}36%{opacity:1}58%,72%{stroke-dashoffset:0;opacity:1}82%,100%{stroke-dashoffset:0;opacity:0}}
+@media (prefers-reduced-motion:reduce){.plate,.gate,.body,.trace{animation:none!important}}</style><defs><linearGradient id="a-p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B5AD6"/><stop offset="1" stop-color="#35146B"/></linearGradient></defs><g class="plate"><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#a-p)"/></g><g class="gate"><g transform="translate(27.59 37.29) scale(0.8458)"><path class="trace" d="M62 452C40 262 190 30 398 30" fill="none" stroke="#CDB2FF" stroke-width="22" stroke-linecap="round" opacity="0"/><g class="body"><path fill="#FDF6EC" fill-rule="evenodd" d="M108 436C62 418 70 340 96 270C142 148 250 62 354 72C432 80 478 140 462 208C448 268 386 292 340 268C302 248 300 200 336 188C362 180 384 200 374 222C398 224 418 204 414 176C408 134 362 122 318 134C262 166 232 216 238 270C244 318 272 340 262 384C255 440 166 460 108 436ZM132 352C128 270 172 180 254 138C276 127 290 152 270 162C210 198 176 262 172 344C172 374 133 380 132 352Z"/></g></g></g></svg>

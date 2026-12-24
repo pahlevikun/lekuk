@@ -1,0 +1,8 @@
+# Tools for exporting the UFO masters and building the fonts
+gftools==0.10.11
+fontmake==3.12.2
+fonttools==4.69.1
+skia-pathops==0.9.2
+ufoLib2==0.19.1
+pillow==13.0.0
+fontbakery==1.1.0

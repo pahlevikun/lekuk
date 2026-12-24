@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="400" maximum="700" default="400"/>
+  </axes>
+  <sources>
+    <source filename="Lekuk-Regular.ufo" name="Lekuk Regular" familyname="Lekuk" stylename="Regular">
+      <location><dimension name="Weight" xvalue="400"/></location>
+    </source>
+    <source filename="Lekuk-Bold.ufo" name="Lekuk Bold" familyname="Lekuk" stylename="Bold">
+      <location><dimension name="Weight" xvalue="700"/></location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Lekuk" stylename="Regular" filename="instances/Lekuk-Regular.ufo">
+      <location><dimension name="Weight" xvalue="400"/></location>
+    </instance>
+    <instance familyname="Lekuk" stylename="Bold" filename="instances/Lekuk-Bold.ufo">
+      <location><dimension name="Weight" xvalue="700"/></location>
+    </instance>
+  </instances>
+</designspace>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idieresis" format="2">
+  <advance width="354"/>
+  <unicode hex="00CF"/>
+  <outline>
+    <contour>
+      <point x="183.0873442528818" y="0.0" type="line"/>
+      <point x="310.04277036297657" y="720.0" type="line"/>
+      <point x="204.0427779923711" y="720.0" type="line"/>
+      <point x="77.08735188227631" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="232.48037680655943" y="835.0" type="curve" smooth="yes"/>
+      <point x="237.64180460227192" y="864.2719116210938"/>
+      <point x="218.09761077580725" y="888.0"/>
+      <point x="188.82570869145667" y="888.0" type="curve" smooth="yes"/>
+      <point x="159.55380851445472" y="888.0"/>
+      <point x="131.64181032431782" y="864.2719116210938"/>
+      <point x="126.48038252860532" y="835.0" type="curve" smooth="yes"/>
+      <point x="121.3189547328928" y="805.7280883789062"/>
+      <point x="140.86314855935746" y="782.0"/>
+      <point x="170.1350487363594" y="782.0" type="curve" smooth="yes"/>
+      <point x="199.40695082071" y="782.0"/>
+      <point x="227.3189490108469" y="805.7280883789062"/>
+    </contour>
+    <contour>
+      <point x="428.1603694823407" y="835.0" type="curve" smooth="yes"/>
+      <point x="433.32179727805317" y="864.2719116210938"/>
+      <point x="413.777595822194" y="888.0"/>
+      <point x="384.5056994598893" y="888.0" type="curve" smooth="yes"/>
+      <point x="355.2338030975846" y="888.0"/>
+      <point x="327.32179727805317" y="864.2719116210938"/>
+      <point x="322.1603694823407" y="835.0" type="curve" smooth="yes"/>
+      <point x="316.99894168662814" y="805.7280883789062"/>
+      <point x="336.54314314248734" y="782.0"/>
+      <point x="365.815039504792" y="782.0" type="curve" smooth="yes"/>
+      <point x="395.0869358670967" y="782.0"/>
+      <point x="422.99894168662814" y="805.7280883789062"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0307.case" format="2">
+  <anchor x="0" y="720" name="_top"/>
+  <anchor x="0" y="892" name="top"/>
+  <outline>
+    <contour>
+      <point x="70.18000030517578" y="854.1799926757812" type="curve" smooth="yes"/>
+      <point x="70.18000030517578" y="892.9404296875"/>
+      <point x="38.760414123535156" y="924.3599853515625"/>
+      <point x="0.0" y="924.3599853515625" type="curve" smooth="yes"/>
+      <point x="-38.760414123535156" y="924.3599853515625"/>
+      <point x="-70.18000030517578" y="892.9404296875"/>
+      <point x="-70.18000030517578" y="854.1799926757812" type="curve" smooth="yes"/>
+      <point x="-70.18000030517578" y="815.4195556640625"/>
+      <point x="-38.760414123535156" y="784.0"/>
+      <point x="0.0" y="784.0" type="curve" smooth="yes"/>
+      <point x="38.760414123535156" y="784.0"/>
+      <point x="70.18000030517578" y="815.4195556640625"/>
+    </contour>
+  </outline>
+</glyph>

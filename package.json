@@ -1,0 +1,12 @@
+{
+  "name": "lekuk",
+  "version": "1.1.0",
+  "description": "A friendly geometric sans serif drawn from code. Free for noncommercial use.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "private": true,
+  "homepage": "https://levidev.studio/tools/lekuk/",
+  "repository": { "type": "git", "url": "git+https://github.com/pahlevikun/lekuk.git" },
+  "style": "lekuk.css",
+  "exports": { ".": "./lekuk.css", "./lekuk.css": "./lekuk.css", "./fonts/*": "./fonts/*" },
+  "files": ["fonts", "lekuk.css", "LICENSE.md"]
+}

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macron" format="2">
+  <advance width="396"/>
+  <unicode hex="00AF"/>
+  <outline>
+    <contour>
+      <point x="113.70923361134209" y="648.0" type="line"/>
+      <point x="417.54922994923265" y="648.0" type="line"/>
+      <point x="432.715588816283" y="734.0126953125" type="line"/>
+      <point x="128.87559247839235" y="734.0126953125" type="line"/>
+    </contour>
+  </outline>
+</glyph>

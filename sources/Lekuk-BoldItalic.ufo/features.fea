@@ -1,0 +1,7 @@
+table STAT {
+    ElidedFallbackName { name "Regular"; };
+    DesignAxis wght 0 { name "Weight"; };
+    DesignAxis ital 1 { name "Italic"; };
+    AxisValue { location wght 700; name "Bold"; };
+    AxisValue { location ital 1; name "Italic"; };
+} STAT;

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecircumflex" format="2">
+  <advance width="636"/>
+  <unicode hex="00CA"/>
+  <outline>
+    <contour>
+      <point x="529.8584746239756" y="0.0" type="line"/>
+      <point x="548.7105802040334" y="106.91560363769531" type="line"/>
+      <point x="152.64545569231456" y="106.91560363769531" type="line"/>
+      <point x="190.3841191685308" y="320.94219970703125" type="line"/>
+      <point x="452.0122929966558" y="320.94219970703125" type="line"/>
+      <point x="470.86439588617736" y="427.8577880859375" type="line"/>
+      <point x="209.2362220580524" y="427.8577880859375" type="line"/>
+      <point x="241.89666257068515" y="613.0843505859375" type="line"/>
+      <point x="637.9617870824039" y="613.0843505859375" type="line"/>
+      <point x="656.8139007340703" y="720.0" type="line"/>
+      <point x="139.74877622235155" y="720.0" type="line"/>
+      <point x="12.793350112256775" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="264.6349140775459" y="782.0" type="line"/>
+      <point x="380.79491011026073" y="782.0" type="line"/>
+      <point x="428.2717728824608" y="831.4357299804688" type="line"/>
+      <point x="458.3148991239326" y="782.0" type="line"/>
+      <point x="574.4749027860421" y="782.0" type="line"/>
+      <point x="501.117355803089" y="902.0" type="line"/>
+      <point x="380.31094405992496" y="902.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

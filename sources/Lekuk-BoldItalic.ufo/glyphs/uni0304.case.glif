@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0304.case" format="2">
+  <anchor x="80" y="720" name="_top"/>
+  <anchor x="105" y="859" name="top"/>
+  <outline>
+    <contour>
+      <point x="-81.51728578089678" y="792.0" type="line"/>
+      <point x="267.36592344761885" y="792.0" type="line"/>
+      <point x="284.8022123755253" y="890.8861083984375" type="line"/>
+      <point x="-64.08099685299031" y="890.8861083984375" type="line"/>
+    </contour>
+  </outline>
+</glyph>
