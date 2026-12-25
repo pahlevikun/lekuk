@@ -87,6 +87,10 @@
       <string>Ycircumflex</string>
       <string>Ygrave</string>
     </array>
+    <key>public.kern1.eight</key>
+    <array>
+      <string>eight</string>
+    </array>
     <key>public.kern1.emdash</key>
     <array>
       <string>emdash</string>
@@ -99,6 +103,14 @@
     <array>
       <string>f</string>
     </array>
+    <key>public.kern1.five</key>
+    <array>
+      <string>five</string>
+    </array>
+    <key>public.kern1.four</key>
+    <array>
+      <string>four</string>
+    </array>
     <key>public.kern1.hyphen</key>
     <array>
       <string>hyphen</string>
@@ -107,6 +119,14 @@
     <array>
       <string>k</string>
       <string>uni0137</string>
+    </array>
+    <key>public.kern1.nine</key>
+    <array>
+      <string>nine</string>
+    </array>
+    <key>public.kern1.one</key>
+    <array>
+      <string>one</string>
     </array>
     <key>public.kern1.q</key>
     <array>
@@ -127,6 +147,26 @@
       <string>uni0157</string>
       <string>rcaron</string>
     </array>
+    <key>public.kern1.seven</key>
+    <array>
+      <string>seven</string>
+    </array>
+    <key>public.kern1.six</key>
+    <array>
+      <string>six</string>
+    </array>
+    <key>public.kern1.slash</key>
+    <array>
+      <string>slash</string>
+    </array>
+    <key>public.kern1.three</key>
+    <array>
+      <string>three</string>
+    </array>
+    <key>public.kern1.two</key>
+    <array>
+      <string>two</string>
+    </array>
     <key>public.kern1.v</key>
     <array>
       <string>v</string>
@@ -146,6 +186,10 @@
       <string>ydieresis</string>
       <string>ycircumflex</string>
       <string>ygrave</string>
+    </array>
+    <key>public.kern1.zero</key>
+    <array>
+      <string>zero</string>
     </array>
     <key>public.kern2.A</key>
     <array>
@@ -297,6 +341,10 @@
       <string>eogonek</string>
       <string>ecaron</string>
     </array>
+    <key>public.kern2.eight</key>
+    <array>
+      <string>eight</string>
+    </array>
     <key>public.kern2.emdash</key>
     <array>
       <string>emdash</string>
@@ -304,6 +352,14 @@
     <key>public.kern2.endash</key>
     <array>
       <string>endash</string>
+    </array>
+    <key>public.kern2.five</key>
+    <array>
+      <string>five</string>
+    </array>
+    <key>public.kern2.four</key>
+    <array>
+      <string>four</string>
     </array>
     <key>public.kern2.g</key>
     <array>
@@ -334,6 +390,10 @@
       <string>uni0146</string>
       <string>ncaron</string>
     </array>
+    <key>public.kern2.nine</key>
+    <array>
+      <string>nine</string>
+    </array>
     <key>public.kern2.o</key>
     <array>
       <string>o</string>
@@ -346,6 +406,10 @@
       <string>omacron</string>
       <string>obreve</string>
       <string>ohungarumlaut</string>
+    </array>
+    <key>public.kern2.one</key>
+    <array>
+      <string>one</string>
     </array>
     <key>public.kern2.p</key>
     <array>
@@ -411,12 +475,32 @@
     <array>
       <string>semicolon</string>
     </array>
+    <key>public.kern2.seven</key>
+    <array>
+      <string>seven</string>
+    </array>
+    <key>public.kern2.six</key>
+    <array>
+      <string>six</string>
+    </array>
+    <key>public.kern2.slash</key>
+    <array>
+      <string>slash</string>
+    </array>
     <key>public.kern2.t</key>
     <array>
       <string>t</string>
       <string>uni0163</string>
       <string>tcaron</string>
       <string>uni021B</string>
+    </array>
+    <key>public.kern2.three</key>
+    <array>
+      <string>three</string>
+    </array>
+    <key>public.kern2.two</key>
+    <array>
+      <string>two</string>
     </array>
     <key>public.kern2.u</key>
     <array>
@@ -462,6 +546,10 @@
       <string>zacute</string>
       <string>zdotaccent</string>
       <string>zcaron</string>
+    </array>
+    <key>public.kern2.zero</key>
+    <array>
+      <string>zero</string>
     </array>
   </dict>
 </plist>

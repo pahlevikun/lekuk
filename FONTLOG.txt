@@ -25,6 +25,9 @@ ChangeLog
   heavier weights and nearly touched R, A and K in Bold.
 - q, g, j, y and p are pushed apart from a following j where the two
   descenders would touch.
+- Kerning for figures: 1, 4 and 7 against the other figures and the period,
+  closing only part of the extra white so numbers keep an even rhythm. Also
+  k against the period and comma.
 
 24 December 2026 (Farhan Yuda Pahlevi) Lekuk v1.1.0
 - New licence: PolyForm Noncommercial 1.0.0. Free for noncommercial use;

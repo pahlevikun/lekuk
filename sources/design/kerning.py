@@ -35,7 +35,7 @@ PAIRS = {
     "P": "AJaeo" + PERIODS,
     "K": ROUND_CAPS + "eouvwy" + DASHES,
     "X": ROUND_CAPS + "eo" + DASHES,
-    "k": "cdeoq" + DASHES,
+    "k": "cdeoq" + PERIODS + DASHES,
     "O": "ATVWXY" + PERIODS,
     "D": "ATVWY" + PERIODS,
     "r": "acdeoq" + PERIODS + DASHES,
@@ -49,6 +49,15 @@ PAIRS = {
     "–": "TVWXY",
     "—": "TVWXY",
 }
+# figures: 1, 4 and 7 leave open space beside them (Farhan, 25 Dec: no figure pair was kerned in 1.1.0)
+FIGURES = "0123456789"
+for _f in FIGURES:
+    PAIRS[_f] = (FIGURES + PERIODS) if _f in "17" else "17" + (PERIODS if _f == "4" else "")
+PAIRS["7"] += "A/"
+PAIRS["/"] = "47"
+FIGURE_STRENGTH = 0.45   # figures keep an even rhythm in numbers, so only part of the extra white is closed
+FIGURE_LIMIT = 70
+
 # these may only be pushed apart: the left glyph overhangs, so an accent or a mark can run into it
 OVERHANG_PAIRS = {"f": CLOSE_QUOTES + "?!)]}" + "bhklit", "T": "ltbhk", "r": CLOSE_QUOTES,
                   # j's tail tucks under the letter before; next to another descender it can touch (qj in Bold)
@@ -131,14 +140,16 @@ def kerning(profiles, xheight, capheight):
             for b in rights:
                 if a not in profiles or b not in profiles:
                     continue
-                caps = a.isupper() and b.isupper()
+                caps = (a.isupper() or a.isdigit()) and (b.isupper() or b.isdigit())   # figures sit at cap height
                 top = capheight if caps else xheight
                 near, target = high if caps else low
                 value = 0
                 if may_tighten:
                     excess = optical(profiles[a], profiles[b], top, near + DEPTH) - target
-                    if excess * STRENGTH > THRESHOLD:
-                        value = -min(LIMIT, 5 * round(excess * STRENGTH / 5))
+                    figure = a.isdigit() and (b.isdigit() or b in PERIODS)
+                    strength, limit = (FIGURE_STRENGTH, FIGURE_LIMIT) if figure else (STRENGTH, LIMIT)
+                    if excess * strength > THRESHOLD:
+                        value = -min(limit, 5 * round(excess * strength / 5))
 
                 def allowed(x, y, wanted):
                     gap = closest(profiles[x], profiles[y])
