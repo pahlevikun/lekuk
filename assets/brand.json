@@ -1,0 +1,23 @@
+{
+  "product": "Lekuk",
+  "id": "lekuk",
+  "selection": "Lama",
+  "tagline": "A typeface drawn in code",
+  "workflow": [
+    "Write",
+    "Shape",
+    "Connect"
+  ],
+  "colors": [
+    "#64359c",
+    "#361268",
+    "#1d143a",
+    "#ede7ee"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "darkIconColors": [
+    "#39284f",
+    "#1e192e"
+  ]
+}
